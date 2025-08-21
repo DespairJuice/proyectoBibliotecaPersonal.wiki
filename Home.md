@@ -2,5 +2,5 @@
 ---
 |Integrantes|Correo|Rol|
 |-|-|-|
-|Juan José Nieto Rojas|jnietor4@ucentral.edu.co|Desarrollador|
-|Ken Kagehira Kagehira|kkagehirak@ucentral.edu.co|Desarrollador| 
+|Juan José Nieto Rojas|jnietor4@ucentral.edu.co|Scrum Master, Desarrollador|
+|Ken Kagehira Kagehira|kkagehirak@ucentral.edu.co|Product Owner, Desarrollador| 
