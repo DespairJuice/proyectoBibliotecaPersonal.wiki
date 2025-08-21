@@ -14,9 +14,13 @@ Backlog del Sprint:
 Configuración inicial del proyecto Spring Boot
 
  -Diseño del modelo de datos para libros
+
  -Implementación del repositorio JPA
+
  -Desarrollo de servicios para gestión de libros
+
  -Creación de endpoints CRUD básicos
+
  -Configuración de base de datos H2
 
 Al finalizar el primer sprint, se tendrá una API funcional con las operaciones CRUD básicas completamente implementadas, permitiendo crear, leer, actualizar y eliminar libros. Se dispondrá de un modelo de datos completo y normalizado para la gestión de libros, que incluirá todos los campos requeridos. Además, se entregará la base de datos H2 correctamente configurada y operativa, con la persistencia de datos asegurada.
@@ -28,9 +32,13 @@ Backlog del Sprint:
 Implementar sistema de estados de lectura (QUIERO_LER, LEVENDO, LEÍDO)
 
  -Desarrollar búsqueda por título y autor (coincidencia parcial)
+
  -Crear filtros por estado de lectura
+
  -Implementar sistema de rating con estrellas (1-5)
+
  -Agregar filtro por rating mínimo
+
  -Mejorar manejo de excepciones y mensajes de error
 
 Al concluir el segundo sprint, se habrá desarrollado e integrado un sistema de búsqueda y filtros avanzados que permite encontrar libros por título, autor y otros criterios con coincidencia parcial e insensible a mayúsculas. Se entregará la gestión completa de los estados de lectura (QUIERO_LER, LEVENDO, LEÍDO) y el sistema de calificación por estrellas de 1 a 5, junto con la capacidad de filtrar por rating mínimo. También se incluirá un manejo de errores mejorado con mensajes claros y personalizados para el usuario.
@@ -42,10 +50,11 @@ Backlog del Sprint:
 Implementar sistema de notas personales por libro
 
  -Desarrollar edición de notas en tiempo real
+
  -Crear validación avanzada de ISBN
+
  -Implementar prevención de duplicados por ISBN
- -Agregar documentación Swagger/OpenAPI
- -Escribir tests unitarios y de integración
+
  -Optimizar consultas y rendimiento
 
 Al terminar el tercer sprint, estará implementado el sistema de notas personales para cada libro, con capacidad de edición. Se entregará la funcionalidad de prevención de duplicados de libros mediante la validación del ISBN.
