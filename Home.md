@@ -1,5 +1,5 @@
-Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal
-
+### **Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal**
+---
 |Integrantes|Correo|Rol|
 |-|-|-|
 |Juan José Nieto Rojas|jnietor4@ucentral.edu.co|Desarrollador|
