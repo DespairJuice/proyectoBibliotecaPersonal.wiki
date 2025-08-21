@@ -5,7 +5,7 @@ La elección de SCRUM impacta de forma positiva en este proyecto, ya que permite
 Dentro de SCRUM, una de las prácticas clave es el Daily SCRUM, una reunión breve que se realiza todos los días con el equipo de desarrollo. Su objetivo es sincronizar el trabajo, identificar posibles obstáculos y planificar las actividades de las próximas 24 horas. En esta reunión, cada miembro responde tres preguntas fundamentales: ¿qué hice ayer?, ¿qué haré hoy?, ¿qué impedimentos tengo? De esta forma, se asegura la coordinación del equipo y se mantiene un flujo constante de avance hacia los objetivos del sprint.
 
 
-SPRINT 1: Creación y Gestión Básica de Libros
+#SPRINT 1: Creación y Gestión Básica de Libros
 Objetivo: Establecer la base del sistema con el CRUD completo de libros
 
 Backlog del Sprint:
@@ -21,7 +21,7 @@ Configuración inicial del proyecto Spring Boot
 
  -Configuración de base de datos H2
 
-SPRINT 2: Búsqueda, Filtros y Estados de Lectura
+#SPRINT 2: Búsqueda, Filtros y Estados de Lectura
 Objetivo: Implementar sistema de búsqueda y gestión de estados de lectura
 
 Backlog del Sprint:
@@ -37,7 +37,7 @@ Implementar sistema de estados de lectura (QUIERO_LER, LEVENDO, LEÍDO)
 
  -Mejorar manejo de excepciones y mensajes de error
 
-SPRINT 3: Notas Personales y Funcionalidades Avanzadas
+#SPRINT 3: Notas Personales y Funcionalidades Avanzadas
 Objetivo: Completar funcionalidades avanzadas y preparar para producción
 
 Backlog del Sprint:
