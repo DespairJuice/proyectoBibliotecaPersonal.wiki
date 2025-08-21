@@ -1,6 +1,6 @@
 #### Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
-* [Metodología](Metodologia)
+* [Metodología](Metodología)
 
 ---------
 #### Análisis
