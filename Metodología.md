@@ -26,6 +26,7 @@ Configuración inicial del proyecto Spring Boot
 Al finalizar el primer sprint, se tendrá una API funcional con las operaciones CRUD básicas completamente implementadas, permitiendo crear, leer, actualizar y eliminar libros. Se dispondrá de un modelo de datos completo y normalizado para la gestión de libros, que incluirá todos los campos requeridos. Además, se entregará la base de datos H2 correctamente configurada y operativa, con la persistencia de datos asegurada.
 
 **SPRINT 2: Búsqueda, Filtros y Estados de Lectura**
+
 *Objetivo: Implementar sistema de búsqueda y gestión de estados de lectura*
 
 Backlog del Sprint:
@@ -44,6 +45,7 @@ Implementar sistema de estados de lectura (QUIERO_LER, LEVENDO, LEÍDO)
 Al concluir el segundo sprint, se habrá desarrollado e integrado un sistema de búsqueda y filtros avanzados que permite encontrar libros por título, autor y otros criterios con coincidencia parcial e insensible a mayúsculas. Se entregará la gestión completa de los estados de lectura (QUIERO_LER, LEVENDO, LEÍDO) y el sistema de calificación por estrellas de 1 a 5, junto con la capacidad de filtrar por rating mínimo. También se incluirá un manejo de errores mejorado con mensajes claros y personalizados para el usuario.
 
 **SPRINT 3: Notas Personales y Funcionalidades Avanzadas**
+
 *Objetivo: Completar funcionalidades avanzadas y preparar para producción*
 
 Backlog del Sprint:
