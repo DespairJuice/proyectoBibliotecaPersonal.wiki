@@ -1,4 +1,4 @@
-### **Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal**
+## **Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal**
 ---
 |Integrantes|Correo|Rol|
 |-|-|-|
