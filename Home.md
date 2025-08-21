@@ -1,6 +1,6 @@
 Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal
 
-|Integrantes|Rol|
-|-|-|
-|Juan José Nieto Rojas|Desarrollador|
-|Ken Kagehira Kagehira|Desarrollador| 
+|Integrantes|Correo|Rol|
+|-|-|-|
+|Juan José Nieto Rojas|jnietor4@ucentral.edu.co|Desarrollador|
+|Ken Kagehira Kagehira|kkagehirak@ucentral.edu.co|Desarrollador| 
