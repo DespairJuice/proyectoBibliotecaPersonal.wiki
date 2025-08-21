@@ -1,10 +1,7 @@
-Este proyecto consiste en el desarrollo de una API para la gestión de una biblioteca personal, diseñada para que los usuarios puedan organizar y administrar sus libros de manera sencilla. La aplicación permitirá registrar los libros que poseen, aquellos que han leído, los que están leyendo actualmente y los que desean leer en el futuro. Además, integrará funcionalidades de búsqueda y filtrado para facilitar la localización de títulos, autores o géneros específicos. De esta manera, el sistema ofrecerá una experiencia completa de seguimiento y control de la lectura, adaptada a las necesidades individuales de cada usuario.
+Este proyecto consiste en el desarrollo de una API para la gestión de una biblioteca personal, diseñada para que los usuarios puedan organizar y administrar sus libros de manera sencilla y estructurada. La aplicación permitirá registrar libros con información detallada como título, autor, ISBN, género, estado de lectura, calificación con estrellas y notas personales. Con ello, cada usuario podrá mantener una colección organizada y enriquecida con valoraciones y reflexiones propias sobre sus lecturas.
 
-Su objetivo es permitir a los usuarios administrar de manera estructurada sus libros mediante operaciones CRUD (Create, Read, Update, Delete).
+La API estará basada en operaciones CRUD (Create, Read, Update, Delete) que facilitarán la creación de nuevos registros, la consulta de la biblioteca completa, la modificación de cualquier dato (incluido el estado de lectura o las notas) y la eliminación de libros cuando ya no sean relevantes. Se integrarán mecanismos para evitar duplicados a través de la validación por ISBN, garantizando la consistencia de la información.
 
-Por lo que la API permitirá:
+Adicionalmente, el sistema ofrecerá funcionalidades de búsqueda y filtrado, permitiendo localizar libros por título o autor, incluso con coincidencias parciales y sin importar mayúsculas o minúsculas. También se podrá filtrar la colección por estado de lectura o por calificación mínima, lo que brinda al usuario una forma rápida de encontrar tanto los libros que está leyendo actualmente como los que ha valorado más positivamente.
 
-1. Registro de libros con información básica como título, autor, género, año de publicación y estado de lectura (leído, leyendo, por leer).
-2. Consulta de libros mediante endpoints que soporten búsqueda y filtrado por parámetros como título, autor, género o estado.
-3. Actualización de registros para modificar información o cambiar el estado de un libro según el progreso del usuario.
-4. Eliminación de libros de la biblioteca personal cuando ya no sean relevantes.
+Finalmente, se contemplará un manejo claro de errores mediante mensajes comprensibles y orientados al usuario, asegurando una experiencia de uso fluida y confiable, adaptandose a las necesidades individuales de gestión de lectura de cada usuario.
