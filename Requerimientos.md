@@ -1,9 +1,9 @@
-|Código|Descripción|
-|-|-|
-|RQ - 1|Guardar libros en su biblioteca personal con información como título, autor, ISBN, estado de lectura, rating opcional y notas personales. Como puede equivocarse al ingresar los datos, necesita poder actualizar cualquier información del libro en cualquier momento, incluso podría borrar un libro si ya no lo necesita en su colección.|
+|Código|Descripción|rol|Usuario funcional|
+|-|-|-|-|
+|RQ - 1|Guardar libros en su biblioteca personal con información como título, autor, ISBN, estado de lectura, rating opcional y notas personales. Como puede equivocarse al ingresar los datos, necesita poder actualizar cualquier información del libro en cualquier momento, incluso podría borrar un libro si ya no lo necesita en su colección.|Usuario|Cliente|
 |RQ - 2|Cuando el usuario consulta su biblioteca, quiere ver todos sus libros organizados y poder buscar libros específicos por título o autor. Necesita que el sistema encuentre libros incluso si escribe sólo parte del título o del autor, sin importar mayúsculas o minúsculas.|
-|RQ - 3|Puede filtrar sus libros por estado de lectura (QUIERO_LEER, LEYENDO, LEÍDO) para poder organizar mejor su lectura y encontrar rápidamente los libros que está leyendo actualmente o los que planea leer después.|
-|RQ - 4|Califica sus libros con un sistema de estrellas (1 a 5) y poder filtrar por rating mínimo, así puede encontrar fácilmente sus libros mejor calificados o hacer reseñas personales sobre su experiencia de lectura.|
-|RQ - 5|Agrega las notas personales sobre cada libro para recordar impresiones, citas favoritas o detalles importantes de la lectura, y poder editar estas notas en cualquier momento según avance en su lectura o reflexión sobre el libro.|
-|RQ - 6|El sistema evita duplicados de libros cuando se ingresa el mismo ISBN, para mantener su biblioteca ordenada y sin repeticiones innecesarias que dificulten encontrar sus libros.|
-|RQ - 7|El sistema debe mostrar mensajes de error claros y comprensibles cuando el usuario intenta hacer operaciones incorrectas, como buscar un libro que no existe o ingresar datos inválidos, para guiarlo hacia el uso correcto de la aplicación.|
+|RQ - 3|Puede filtrar sus libros por estado de lectura (QUIERO_LEER, LEYENDO, LEÍDO) para poder organizar mejor su lectura y encontrar rápidamente los libros que está leyendo actualmente o los que planea leer después.|Usuario|Cliente|
+|RQ - 4|Califica sus libros con un sistema de estrellas (1 a 5) y poder filtrar por rating mínimo, así puede encontrar fácilmente sus libros mejor calificados o hacer reseñas personales sobre su experiencia de lectura.|Usuario|Cliente|
+|RQ - 5|Agrega las notas personales sobre cada libro para recordar impresiones, citas favoritas o detalles importantes de la lectura, y poder editar estas notas en cualquier momento según avance en su lectura o reflexión sobre el libro.|Usuario|Cliente|
+|RQ - 6|El sistema evita duplicados de libros cuando se ingresa el mismo ISBN, para mantener su biblioteca ordenada y sin repeticiones innecesarias que dificulten encontrar sus libros.|Sitema|Cliente|
+|RQ - 7|El sistema debe mostrar mensajes de error claros y comprensibles cuando el usuario intenta hacer operaciones incorrectas, como buscar un libro que no existe o ingresar datos inválidos, para guiarlo hacia el uso correcto de la aplicación.|Sistema|Cliente|
