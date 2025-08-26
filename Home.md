@@ -1,7 +1,7 @@
 ## **Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal**
 ---
 
-Aplicación móvil de gestión de una biblioteca personal, para organizar y administrar libros de manera sencilla y estructurada, con información detallada como título, autor, ISBN, género, estado de lectura, calificación con estrellas y notas personales.
+Este proyecto consiste en la realización de una aplicación móvil de gestión de una biblioteca personal, para organizar y administrar libros de manera sencilla y estructurada, con información detallada como título, autor, ISBN, género, estado de lectura, calificación con estrellas y notas personales.
 
 
 |Integrantes|Correo|Rol|
