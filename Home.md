@@ -3,6 +3,7 @@
 
 Aplicación móvil para la gestión de una biblioteca personal, para organizar y administrar libros de manera sencilla y estructurada, con información detallada como título, autor, ISBN, género, estado de lectura, calificación con estrellas y notas personales.
 
+
 |Integrantes|Correo|Rol|
 |-|-|-|
 |Giovanny Alexander Briceño|gbricenor@ucentral.edu.co|Supervisor|
