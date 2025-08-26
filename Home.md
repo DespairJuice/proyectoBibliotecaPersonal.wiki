@@ -1,5 +1,8 @@
 ## **Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal**
 ---
+
+Aplicación móvil para la gestión de una biblioteca personal.
+
 |Integrantes|Correo|Rol|
 |-|-|-|
 |Giovanny Alexander Briceño|gbricenor@ucentral.edu.co|Supervisor|
