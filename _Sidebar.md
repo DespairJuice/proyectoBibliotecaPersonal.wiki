@@ -5,3 +5,11 @@
 ---------
 #### Análisis
 * [Requerimientos funcionales](Requerimientos-funcionales)
+
+---------
+#### Historias de usuario
+* [Historias de usuario](Historias-de-usuario)
+
+---------
+#### Backlog
+* [Backlog](Backlog)
