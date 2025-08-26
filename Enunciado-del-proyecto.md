@@ -4,4 +4,4 @@ La aplicación móvil estará basada en operaciones CRUD (Create, Read, Update, 
 
 Adicionalmente, la aplicación móvil ofrecerá funcionalidades de búsqueda y filtrado, permitiendo localizar libros por título o autor, incluso con coincidencias parciales y sin importar mayúsculas o minúsculas. También se podrá filtrar la colección por estado de lectura o por calificación mínima, lo que brinda al usuario una forma rápida de encontrar tanto los libros que está leyendo actualmente como los que ha valorado más positivamente.
 
-Finalmente, se contemplará un manejo claro de errores mediante mensajes comprensibles y orientados al usuario, asegurando una experiencia de uso fluida y confiable, adaptándose a las necesidades individuales de gestión de lectura de cada usuario.
+Finalmente, se contemplará un manejo claro de errores mediante mensajes comprensibles y orientados al usuario, asegurando una experiencia de uso confiable, adaptándose a las necesidades individuales de gestión de lectura de cada usuario.
