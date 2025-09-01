@@ -1,6 +1,6 @@
 |Código|Nombre|Descripción|Responsable|
 |-|-|-|-|
-|HU001|Registrar nuevo libro|Como usuario de la biblioteca Quiero poder agregar un nuevo libro a mi colección Para tener un registro organizado de mis libros||
+|HU001|Registrar nuevo libro|Como usuario de la biblioteca quiero poder agregar un nuevo libro a mi colección para tener un registro organizado de mis libros||
 |HU002|Añadir información opcional al libro|Como usuario detallista Quiero poder agregar información adicional a mis libros Para tener un registro más completo y personalizado||
 |HU003|Ver detalles completos del libro|Como usuario curioso Quiero poder ver toda la información de un libro Para conocer todos los detalles de mi ejemplar||
 |HU004|Editar información del libro|Como usuario que actualiza información Quiero poder modificar los datos de mis libros Para mantener mi biblioteca actualizada y corregir errores||
