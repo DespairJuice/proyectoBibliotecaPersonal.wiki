@@ -14,6 +14,11 @@
 |RQ - 12|El sistema debe permitir eliminar un libro de la biblioteca personal por su ISBN, meduante un botón “Eliminar” en la lista principal (con búsqueda por título).|Usuario|Cliente|
 |RQ - 14|El sistema debe solicitar confirmación antes de eliminar un libro de forma definitiva, mediante una ventana de diálogo modal de confirmación al presionar “Eliminar”.|Sistema|Cliente|
 |RQ - 15|El sistema debe garantizar que la eliminación de un libro elimine también la información asociada (estado de lectura, rating y notas) mediante un proceso automático posterior a la confirmación de eliminación.|Sistema|Cliente|
-|RQ - 16|El sistema debe mostrar un mensaje de error si el ISBN ingresado no es válido en su formato estándar, mediante un mensaje emergente en el formulario “Agregar libro” o “Editar libro”.|sistema|Cliente|
+|RQ - 16|El sistema debe mostrar un mensaje de error si el ISBN ingresado no es válido en su formato estándar, mediante un mensaje emergente en el formulario “Agregar libro” o “Editar libro”.|Sistema|Cliente|
 |RQ - 17|El sistema debe mostrar un mensaje de error si se intenta registrar un ISBN que ya existe en la biblioteca personal del usuario, mediante un mensaje emergente en el formulario “Agregar libro” o “Editar libro”.|Usuario|Cliente|
 |RQ - 18|El sistema debe mostrar un mensaje de error si se intenta eliminar un libro por título cuando existan múltiples libros con el mismo título, mediante un mensaje emergente en la lista principal al intentar eliminar.|Usuario|Cliente|
+|RQ - 2||Usuario|Cliente|
+|RQ - 2||Usuario|Cliente|
+|RQ - 2||Usuario|Cliente|
+|RQ - 2||Usuario|Cliente|
+|RQ - 2||Usuario|Cliente|
