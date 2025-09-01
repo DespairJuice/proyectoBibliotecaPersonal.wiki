@@ -1,5 +1,5 @@
 |Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable|
-|-- | -- | -- | -- | -- | -- | -- | -- | --|
+|-- | -- | -- | -- | -- | -- | -- |
 |HU001 | Registrar nuevo libro | 8 | X |   |   |  
 |HU002 | Añadir información opcional al libro | 5 | X |   |   |  
 |HU003 | Ver detalles completos del libro | 5 | X |   |   |  
