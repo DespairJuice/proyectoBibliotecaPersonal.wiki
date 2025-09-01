@@ -22,5 +22,5 @@
 |RQ - 21|El sistema debe permitir al usuario ingresar un número ISBN completo para localizar un libro específico de manera directa y única en la vista "Buscar libros".|Usuario|Cliente|
 |RQ - 22|El sistema debe permitir al usuario filtrar los resultados de búsqueda seleccionando un estado de lectura (“Leído”, “Leyendo” o “Por leer”) en la vista "Buscar libros".|Usuario|Cliente|
 |RQ - 23|El sistema debe permitir al usuario filtrar los resultados de búsqueda según la calificación (rating) asignada, ya sea por valor exacto (ej. 4 estrellas) o por rangos (ej. mayor o igual a 3 estrellas) en la vista "Buscar libros".|Usuario|Cliente|
-|RQ - 24||Usuario|Cliente|
-|RQ - 25||Usuario|Cliente|
+|RQ - 24|El sistema debe mostrar los resultados de la búsqueda en formato de lista, incluyendo los datos principales de cada libro (título, autor, estado de lectura, rating y notas si existen), en la vista "Buscar libros".|Sistema|Cliente|
+|RQ - 25|El usuario debe poder seleccionar un libro desde la lista de resultados para acceder a su ficha detallada.|Usuario|Cliente|
