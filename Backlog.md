@@ -1,4 +1,4 @@
-*Product Backlog Priorizado*
+**Product Backlog Priorizado**
 |Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable|
 |-- | -- | -- | -- | -- | -- | -- |
 |HU001 | Registrar nuevo libro | 8 | X |   |   |  
