@@ -1,7 +1,7 @@
 |Código|Descripción|Rol|Usuario funcional|
 |-|-|-|-|
 |RQ - 1|El sistema debe permitir registrar un nuevo libro en la biblioteca personal con la información mínima obligatoria: título, autor e ISBN en el formulario “Agregar libro” en la pantalla principal de la biblioteca.|Usuario|Cliente|
-|RQ - 2|El sistema debe permitir añadir información adicional opcional al registrar un libro, como estado de lectura (ej. leído, leyendo, por leer), rating por estrellas de 1 a 5 y notas personales en la sección de campos opcionales dentro del formulario “Agregar libro”.|Usuario|Cliente|
+|RQ - 2|El sistema debe permitir añadir información adicional opcional al registrar un libro, como estado de lectura (Leído, Leyendo, Por leer), rating por estrellas de 1 a 5 y notas personales en la sección de campos opcionales dentro del formulario “Agregar libro”.|Usuario|Cliente|
 |RQ - 3|El sistema debe validar que el ISBN ingresado sea único en la biblioteca del usuario, evitando duplicados mediante una validación en tiempo real en el formulario “Agregar libro”.|Sistema|Cliente|
 |RQ - 4|El sistema debe permitir consultar los detalles completos de cualquier libro registrado por el usuario, en la vista “Detalles de libro” accesible al seleccionar un libro de la lista principal.|Usuario|Cliente|
 |RQ - 5|El sistema debe permitir modificar el título de un libro registrado mediante la opción “Editar” en la vista “Detalles de libro”.|Usuario|Cliente|
