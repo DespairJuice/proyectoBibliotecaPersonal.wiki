@@ -1,38 +1,38 @@
 **Product Backlog Priorizado**
 |Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable|
 |-- | -- | -- | -- | -- | -- | -- |
-|HU001 | Registrar nuevo libro | 8 | X |   |   |  |
-|HU002 | Añadir información opcional al libro | 5 | X |   |   |  |
-|HU003 | Ver detalles completos del libro | 5 | X |   |   |  |
-|HU004 | Editar información del libro | 8 |   | X |   |  |
-|HU005 | Validar ISBN único | 3 |   | X |   |  |
-|HU006 | Buscar libros por diferentes criterios | 8 |   |   | X |  |
-|HU007 | Filtrar libros por estado y rating | 5 |   |   | X |  |
-|HU008 | Eliminar libro con confirmación | 3 |   | X |   |  |
-|HU009 | Gestión de marca de tiempo | 2 |   | X |   ||
+|HU001 | Registrar nuevo libro | 8 | X |   |   | Ken |
+|HU002 | Añadir información opcional al libro | 5 | X |   |   | Juan |
+|HU003 | Ver detalles completos del libro | 5 | X |   |   | Ken |
+|HU004 | Editar información del libro | 8 |   | X |   | Juan |
+|HU005 | Validar ISBN único | 3 |   | X |   | Juan |
+|HU006 | Buscar libros por diferentes criterios | 8 |   |   | X | Juan |
+|HU007 | Filtrar libros por estado y rating | 5 |   |   | X | Ken|
+|HU008 | Eliminar libro con confirmación | 3 |   | X |   | Ken |
+|HU009 | Gestión de marca de tiempo | 2 |   | X |   | Juan |
 
 **Sprint Backlog 1**
 |Código | Historia de Usuario | PHU | Responsable|
 |-- | -- | -- | --|
-|HU001 | Registrar nuevo libro | 8 | |
-|HU002 | Añadir información opcional al libro | 5 | |
-|HU003 | Ver detalles completos del libro | 5 | |
+|HU001 | Registrar nuevo libro | 8 | Ken|
+|HU002 | Añadir información opcional al libro | 5 |Juan |
+|HU003 | Ver detalles completos del libro | 5 |Ken |
 |Total PHU Sprint 1 |   | 18 |  
 
 **Sprint Backlog 2**
 |Código | Historia de Usuario | PHU | Responsable|
 |-- | -- | -- | --|
-|HU004 | Editar información del libro | 8 | |
-|HU005 | Validar ISBN único | 3 | |
-|HU008 | Eliminar libro con confirmación | 3 | |
-|HU009 | Gestión de marca de tiempo | 2 | |
+|HU004 | Editar información del libro | 8 | Juan|
+|HU005 | Validar ISBN único | 3 | Juan|
+|HU008 | Eliminar libro con confirmación | 3 | Ken|
+|HU009 | Gestión de marca de tiempo | 2 | Juan|
 |Total PHU Sprint 2 |   | 16 |  
 
 **Sprint Backlog 3**
 |Código | Historia de Usuario | PHU | Responsable|
 |-- | -- | -- | --|
-|HU006 | Buscar libros por diferentes criterios | 8 | |
-|HU007 | Filtrar libros por estado y rating | 5 | |
+|HU006 | Buscar libros por diferentes criterios | 8 | Juan|
+|HU007 | Filtrar libros por estado y rating | 5 | Ken|
 |Total PHU Sprint 3 |   | 13 |
 
 
