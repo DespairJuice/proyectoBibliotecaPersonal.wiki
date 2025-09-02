@@ -4,34 +4,34 @@
 |HU001 | Registrar nuevo libro | 8 | X |   |   | Ken |
 |HU002 | Añadir información opcional al libro | 5 | X |   |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU003 | Ver detalles completos del libro | 5 | X |   |   | Ken |
-|HU004 | Editar información del libro | 8 |   | X |   | Juan |
-|HU005 | Validar ISBN único | 3 |   | X |   | Juan |
-|HU006 | Buscar libros por diferentes criterios | 8 |   |   | X | Juan |
+|HU004 | Editar información del libro | 8 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
+|HU005 | Validar ISBN único | 3 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
+|HU006 | Buscar libros por diferentes criterios | 8 |   |   | X | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU007 | Filtrar libros por estado y rating | 5 |   |   | X | Ken|
 |HU008 | Eliminar libro con confirmación | 3 |   | X |   | Ken |
-|HU009 | Gestión de marca de tiempo | 2 |   | X |   | Juan |
+|HU009 | Gestión de marca de tiempo | 2 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 
 **Sprint Backlog 1**
 |Código | Historia de Usuario | PHU | Responsable|
 |-- | -- | -- | --|
 |HU001 | Registrar nuevo libro | 8 | Ken|
-|HU002 | Añadir información opcional al libro | 5 |Juan |
+|HU002 | Añadir información opcional al libro | 5 |[jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU003 | Ver detalles completos del libro | 5 |Ken |
 |Total PHU Sprint 1 |   | 18 |  
 
 **Sprint Backlog 2**
 |Código | Historia de Usuario | PHU | Responsable|
 |-- | -- | -- | --|
-|HU004 | Editar información del libro | 8 | Juan|
-|HU005 | Validar ISBN único | 3 | Juan|
+|HU004 | Editar información del libro | 8 | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
+|HU005 | Validar ISBN único | 3 | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU008 | Eliminar libro con confirmación | 3 | Ken|
-|HU009 | Gestión de marca de tiempo | 2 | Juan|
+|HU009 | Gestión de marca de tiempo | 2 | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |Total PHU Sprint 2 |   | 16 |  
 
 **Sprint Backlog 3**
 |Código | Historia de Usuario | PHU | Responsable|
 |-- | -- | -- | --|
-|HU006 | Buscar libros por diferentes criterios | 8 | Juan|
+|HU006 | Buscar libros por diferentes criterios | 8 | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU007 | Filtrar libros por estado y rating | 5 | Ken|
 |Total PHU Sprint 3 |   | 13 |
 
