@@ -53,7 +53,7 @@ HU001 - Registrar nuevo libro
 HU002 - Añadir información opcional
 |ID | Actividad | Horas Estimadas|
 |-- | -- | --|
-|2.1 | Diseñar componente lista desplegable estado lectura | 2|
+|2.1 | Diseñar componente lista desplegable para estado lectura | 2|
 |2.2 | Implementar componente rating con estrellas | 3|
 |2.3 | Crear área de texto para notas | 1|
 |2.4 | Integrar campos opcionales con sistema guardado | 2|
