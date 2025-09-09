@@ -1,6 +1,6 @@
 **Product Backlog Priorizado**
 |Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Responsable|
-|-- | -- | -- | -- | -- | -- | -- | -- |
+|-- | -- | -- | -- | -- | -- | -- | -- | -- |
 |HU001 | Registrar nuevo libro | 8 | X |   |   |   || [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
 |HU002 | Añadir información opcional al libro | 5 | X |   |   |   | | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU003 | Ver detalles completos del libro | 5 | X |   |   |   ||  [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
