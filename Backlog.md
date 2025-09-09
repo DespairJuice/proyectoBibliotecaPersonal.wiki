@@ -5,7 +5,7 @@
 |HU002 | Añadir información opcional al libro | 5 | X |   |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU003 | Ver detalles completos del libro | 5 | X |   |   | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
 |HU004 | Editar información del libro | 8 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
-|HU005 | Validar ISBN único | 3 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
+|HU005 | Eliminar libro | 3 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU006 | Buscar libros por diferentes criterios | 8 |   |   | X | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU007 | Filtrar libros por estado y rating | 5 |   |   | X | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
 |HU008 | Eliminar libro con confirmación | 3 |   | X |   | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
