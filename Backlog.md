@@ -7,7 +7,6 @@
 |HU004 | Editar información del libro | 8 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU005 | Eliminar libro | 3 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU006 | Buscar libros por diferentes criterios | 8 |   |   | X | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
-|HU007 | Filtrar libros por estado y rating | 5 |   |   | X | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
-|HU008 | Eliminar libro con confirmación | 3 |   | X |   | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
-|HU009 | Gestión de marca de tiempo | 2 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
+|HU007 | Mostrar resultados de búsqueda | 3 |   | X |   | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
+|HU008 | Gestión de marca de tiempo | 2 |   | X |   | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 
