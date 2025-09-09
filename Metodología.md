@@ -4,13 +4,6 @@ La elección de SCRUM impacta de forma positiva en este proyecto, ya que permite
 
 Dentro de SCRUM, una de las prácticas clave es el Daily SCRUM, una reunión breve que se realiza todos los días con el equipo de desarrollo. Su objetivo es sincronizar el trabajo, identificar posibles obstáculos y planificar las actividades de las próximas 24 horas. En esta reunión, cada miembro responde tres preguntas fundamentales: ¿qué hice ayer?, ¿qué haré hoy?, ¿qué impedimentos tengo? De esta forma, se asegura la coordinación del equipo y se mantiene un flujo constante de avance hacia los objetivos del sprint.
 
-------------------------------------------
-## Roles
-|Rol|Encargado|
-|-|-|
-|Dueño Producto|Ken Kagehira Kagehira|
-|Scrum Master|Juan José Nieto Rojas|
-|Desarrollador|Juan José Nieto Rojas - Ken Kagehira Kagehira|
 
 ------------------------------------------
 ## Sprints
