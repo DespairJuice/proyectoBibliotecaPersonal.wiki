@@ -7,5 +7,5 @@ Este proyecto consiste en la realización de una aplicación móvil de gestión 
 |Integrantes|Correo|Rol|
 |-|-|-|
 |Giovanny Alexander Briceño|gbricenor@ucentral.edu.co|Supervisor|
-|Juan José Nieto Rojas|jnietor4@ucentral.edu.co|Scrum Master|
-|Ken Kagehira Kagehira|kkagehirak@ucentral.edu.co|Product Owner| 
+|Juan José Nieto Rojas|jnietor4@ucentral.edu.co|Scrum Master - Desarrollador|
+|Ken Kagehira Kagehira|kkagehirak@ucentral.edu.co|Product Owner - Desarrollador| 
