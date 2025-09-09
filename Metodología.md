@@ -60,3 +60,13 @@ Implementar sistema de notas personales por libro
  -Optimizar consultas y rendimiento
 
 Al terminar el tercer sprint, estará implementado el sistema de notas personales para cada libro, con capacidad de edición. Se entregará la funcionalidad de prevención de duplicados de libros mediante la validación del ISBN.
+
+
+**Herramientas y Tecnologías de Apoyo**
+
+Backend: Spring Boot
+Frontend: Flutter
+Base de Datos: H2 (desarrollo) y PostgreSQL (producción)
+Entorno de Desarrollo: IntelliJ IDEA
+
+Para el desarrollo del proyecto se utiliza Spring Boot en el backend, elegido por su robustez, facilidad de configuración y amplio soporte en la creación de APIs REST. El frontend se desarrolla con Flutter, ya que permite construir aplicaciones móviles multiplataforma con un solo código, optimizando tiempo y asegurando un buen rendimiento. En cuanto a la base de datos, se emplea H2 en la etapa de desarrollo por su ligereza y facilidad de pruebas, mientras que en producción se contempla PostgreSQL por su estabilidad y escalabilidad. Como entorno de trabajo, el equipo utiliza IntelliJ IDEA, que ofrece integración nativa con Spring Boot y herramientas avanzadas para mejorar la productividad.
