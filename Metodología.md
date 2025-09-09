@@ -13,7 +13,7 @@ Dentro de SCRUM, una de las prácticas clave es el Daily SCRUM, una reunión bre
 |Desarrollador|Juan José Nieto Rojas - Ken Kagehira Kagehira|
 
 ------------------------------------------
-
+## Sprints
 Dicho esto, los sprints del proyecto y sus respectivas actividades son las siguientes:
 
 **SPRINT 1: Creación y Gestión Básica de Libros**
@@ -73,7 +73,7 @@ Al terminar el tercer sprint, estará implementado el sistema de notas personale
 
 
 --------------------------------------
-*Herramientas y Tecnologías de Apoyo*
+## Herramientas y Tecnologías de Apoyo
 
 Backend: Spring Boot
 
