@@ -62,7 +62,8 @@ Implementar sistema de notas personales por libro
 Al terminar el tercer sprint, estará implementado el sistema de notas personales para cada libro, con capacidad de edición. Se entregará la funcionalidad de prevención de duplicados de libros mediante la validación del ISBN.
 
 
-#Herramientas y Tecnologías de Apoyo#
+--------------------------------------
+*Herramientas y Tecnologías de Apoyo*
 
 Backend: Spring Boot
 
