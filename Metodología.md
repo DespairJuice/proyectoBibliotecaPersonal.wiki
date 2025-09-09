@@ -7,6 +7,7 @@ Dentro de SCRUM, una de las prácticas clave es el Daily SCRUM, una reunión bre
 ------------------------------------------
 #Roles
 |Rol|Encargado|
+|-|-|
 |Dueño Producto|Ken Kagehira Kagehira|
 |Scrum Master|Juan José Nieto Rojas|
 |Desarrollador|Juan José Nieto Rojas - Ken Kagehira Kagehira|
