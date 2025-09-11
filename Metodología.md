@@ -7,65 +7,104 @@ Dentro de SCRUM, una de las prácticas clave es el Daily SCRUM, una reunión bre
 
 ------------------------------------------
 ## Sprints
+
 Dicho esto, los sprints del proyecto y sus respectivas actividades son las siguientes:
 
-**SPRINT 1: Configuración inicial y registro básico de libros**
+*SPRINT 1: Configuración inicial y registro básico de libros*
 
-*Objetivo: Preparar la base técnica del proyecto y permitir el registro de libros con campos obligatorios*
-
-Backlog del Sprint:
-Configuración inicial del proyecto Spring Boot
-
- -Configuración inicial del proyecto con Spring Boot.
-
- -Diseño del modelo de datos para libros.
-
- -Configuración de la base de datos H2.
-
- -Implementación del repositorio JPA.
-
- -Desarrollo del servicio para registrar libros con campos obligatorios (Título, Autor, ISBN).
-
- -Endpoint para creación y visualización inicial de libros.
-
-Al finalizar el primer sprint, se tendrá una API funcional con las operaciones CRUD básicas completamente implementadas, permitiendo crear, leer, actualizar y eliminar libros. Se dispondrá de un modelo de datos completo y normalizado para la gestión de libros, que incluirá todos los campos requeridos. Además, se entregará la base de datos H2 correctamente configurada y operativa, con la persistencia de datos asegurada.
-
-**SPRINT 2: Búsqueda, Filtros y Estados de Lectura**
-
-*Objetivo: Implementar sistema de búsqueda y gestión de estados de lectura*
+Objetivo: Preparar la base técnica del proyecto y permitir el registro de libros con campos obligatorios
 
 Backlog del Sprint:
-Implementar sistema de estados de lectura (QUIERO_LER, LEVENDO, LEÍDO)
 
- -Desarrollar búsqueda por título y autor (coincidencia parcial)
+Configuración inicial del proyecto con Spring Boot.
 
- -Crear filtros por estado de lectura
+Diseño del modelo de datos para libros.
 
- -Implementar sistema de rating con estrellas (1-5)
+Configuración de la base de datos H2.
 
- -Agregar filtro por rating mínimo
+Implementación del repositorio JPA.
 
- -Mejorar manejo de excepciones y mensajes de error
+Desarrollo del servicio para registrar libros con campos obligatorios (Título, Autor, ISBN).
 
-Al concluir el segundo sprint, se habrá desarrollado e integrado un sistema de búsqueda y filtros avanzados que permite encontrar libros por título, autor y otros criterios con coincidencia parcial e insensible a mayúsculas. Se entregará la gestión completa de los estados de lectura (QUIERO_LER, LEVENDO, LEÍDO) y el sistema de calificación por estrellas de 1 a 5, junto con la capacidad de filtrar por rating mínimo. También se incluirá un manejo de errores mejorado con mensajes claros y personalizados para el usuario.
+Endpoint para creación y visualización inicial de libros.
 
-**SPRINT 3: Notas Personales y Funcionalidades Avanzadas**
+Entregable: Proyecto con la base configurada y funcionalidad para registrar libros de manera básica y visualizarlos en la lista principal.
 
-*Objetivo: Completar funcionalidades avanzadas y preparar para producción*
+SPRINT 2: Gestión completa de libros (CRUD básico)
+
+Objetivo: Completar todas las operaciones principales sobre los libros registrados
 
 Backlog del Sprint:
-Implementar sistema de notas personales por libro
 
- -Desarrollar edición de notas en tiempo real
+Implementación de consulta de detalles completos de un libro (RQ-3).
 
- -Crear validación avanzada de ISBN
+Desarrollo de la funcionalidad para editar información de los libros: título, autor e ISBN (RQ-4, RQ-5, RQ-6).
 
- -Implementar prevención de duplicados por ISBN
+Validación de unicidad y formato correcto del ISBN (RQ-12, RQ-13).
 
- -Optimizar consultas y rendimiento
+Eliminación de libros con confirmación de acción (RQ-11).
 
-Al terminar el tercer sprint, estará implementado el sistema de notas personales para cada libro, con capacidad de edición. Se entregará la funcionalidad de prevención de duplicados de libros mediante la validación del ISBN.
+Registro automático de la fecha y hora de la última actualización (RQ-10).
 
+Entregable: API completa con operaciones CRUD totalmente funcionales y validadas, con control de ISBN y marca de tiempo implementada.
+
+SPRINT 3: Estados de lectura y calificaciones
+
+Objetivo: Incorporar características de organización y valoración de libros
+
+Backlog del Sprint:
+
+Implementación de sistema de estados de lectura (Por leer, Leyendo, Leído) (RQ-7).
+
+Creación de sistema de calificación de libros con estrellas (1 a 5) (RQ-8).
+
+Mostrar estado de lectura y rating en la lista principal y vista de detalles.
+
+Validación de consistencia de datos al modificar información de los libros.
+
+Entregable: Gestión de estados de lectura y calificación integrada al modelo, con visualización clara en la lista de libros y en la vista de detalles.
+
+SPRINT 4: Búsqueda y filtros avanzados
+
+Objetivo: Facilitar la localización de libros dentro de la biblioteca
+
+Backlog del Sprint:
+
+Implementar búsqueda por título (RQ-14).
+
+Implementar búsqueda por autor (RQ-15).
+
+Implementar búsqueda por ISBN (RQ-16).
+
+Mostrar resultados de búsqueda en formato de lista con los datos principales (RQ-19).
+
+Posibilidad de seleccionar un resultado para ver sus detalles completos (RQ-20).
+
+Implementar filtro por estado de lectura (RQ-17).
+
+Implementar filtro por calificación mínima (RQ-18).
+
+Entregable: Sistema de búsqueda y filtrado con visualización clara de resultados, insensible a mayúsculas y con coincidencias parciales, que permite localizar libros de forma precisa y acceder a su información completa.
+
+SPRINT 5: Notas personales y optimización del sistema
+
+Objetivo: Agregar funcionalidades de personalización y preparar el sistema para producción
+
+Backlog del Sprint:
+
+Implementar sistema de notas personales para cada libro (RQ-9).
+
+Edición de notas en tiempo real.
+
+Validación avanzada de ISBN en todos los procesos.
+
+Prevención definitiva de duplicados en la base de datos.
+
+Optimización de consultas y rendimiento.
+
+Manejo mejorado de errores con mensajes claros y orientados al usuario.
+
+Entregable: Sistema enriquecido con notas personales, optimizado en validaciones y rendimiento, con una experiencia de uso confiable y lista para despliegue en un entorno productivo.
 
 --------------------------------------
 ## Herramientas y Tecnologías de Apoyo
