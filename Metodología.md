@@ -112,7 +112,7 @@ Backlog del Sprint:
 **Entregable:** Sistema enriquecido con notas personales, optimizado en validaciones y rendimiento, con una experiencia de uso confiable y lista para despliegue en un entorno productivo.
 
 --------------------------------------
-## Herramientas y Tecnologías de Apoyo
+# Herramientas y Tecnologías de Apoyo
 
 Backend: Spring Boot
 
