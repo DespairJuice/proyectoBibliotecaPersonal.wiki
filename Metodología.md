@@ -6,10 +6,11 @@ Dentro de SCRUM, una de las prácticas clave es el Daily SCRUM, una reunión bre
 
 
 ------------------------------------------
-## Sprints
+# Sprints
 
 Dicho esto, los sprints del proyecto y sus respectivas actividades son las siguientes:
 
+------------------------------------------
 **SPRINT 1: Configuración inicial y registro básico de libros**
 
 *Objetivo: Preparar la base técnica del proyecto y permitir el registro de libros con campos obligatorios*
@@ -30,7 +31,7 @@ Backlog del Sprint:
 
 **Entregable:** Proyecto con la base configurada y funcionalidad para registrar libros de manera básica y visualizarlos en la lista principal.
 
-
+------------------------------------------
 **SPRINT 2: Gestión completa de libros (CRUD básico)**
 
 *Objetivo: Completar todas las operaciones principales sobre los libros registrados*
@@ -49,7 +50,7 @@ Backlog del Sprint:
 
 **Entregable:** API completa con operaciones CRUD totalmente funcionales y validadas, con control de ISBN y marca de tiempo implementada.
 
-
+------------------------------------------
 **SPRINT 3: Estados de lectura y calificaciones**
 
 *Objetivo: Incorporar características de organización y valoración de libros*
@@ -66,7 +67,7 @@ Backlog del Sprint:
 
 **Entregable:** Gestión de estados de lectura y calificación integrada al modelo, con visualización clara en la lista de libros y en la vista de detalles.
 
-
+------------------------------------------
 **SPRINT 4: Búsqueda y filtros avanzados**
 
 *Objetivo: Facilitar la localización de libros dentro de la biblioteca*
@@ -89,7 +90,7 @@ Backlog del Sprint:
 
 **Entregable:** Sistema de búsqueda y filtrado con visualización clara de resultados, insensible a mayúsculas y con coincidencias parciales, que permite localizar libros de forma precisa y acceder a su información completa.
 
-
+------------------------------------------
 **SPRINT 5: Notas personales y optimización del sistema**
 
 *Objetivo: Agregar funcionalidades de personalización y preparar el sistema para producción*
