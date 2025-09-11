@@ -10,4 +10,4 @@
 |HU008|Validar campos al registrar o editar un libro|Como usuario ordenado quiero que el sistema valide los campos obligatorios (incluido ISBN único) para asegurar que la información sea correcta y sin duplicados||
 |HU009|Buscar libros por diferentes criterios|Como usuario que busca información quiero poder encontrar libros por título, autor o ISBN para localizar ejemplares de forma rápida||
 |HU010|Mostrar resultados de búsqueda de libros|Como usuario que realiza búsquedas quiero que el sistema me muestre los resultados de manera clara para identificar fácilmente el libro que busco||
-|HU011|Seleccionar resultados de búsqueda de kibros|Como usuario que consulta resultados quiero poder seleccionar un libro de la lista de búsqueda para acceder a su información completa||
+|HU011|Seleccionar resultados de búsqueda de libros|Como usuario que consulta resultados quiero poder seleccionar un libro de la lista de búsqueda para acceder a su información completa||
