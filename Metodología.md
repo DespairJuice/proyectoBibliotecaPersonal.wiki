@@ -9,22 +9,24 @@ Dentro de SCRUM, una de las prácticas clave es el Daily SCRUM, una reunión bre
 ## Sprints
 Dicho esto, los sprints del proyecto y sus respectivas actividades son las siguientes:
 
-**SPRINT 1: Creación y Gestión Básica de Libros**
+**SPRINT 1: Configuración inicial y registro básico de libros**
 
-*Objetivo: Establecer la base del sistema con el CRUD completo de libros*
+*Objetivo: Preparar la base técnica del proyecto y permitir el registro de libros con campos obligatorios*
 
 Backlog del Sprint:
 Configuración inicial del proyecto Spring Boot
 
- -Diseño del modelo de datos para libros
+ -Configuración inicial del proyecto con Spring Boot.
 
- -Implementación del repositorio JPA
+ -Diseño del modelo de datos para libros.
 
- -Desarrollo de servicios para gestión de libros
+ -Configuración de la base de datos H2.
 
- -Creación de endpoints CRUD básicos
+ -Implementación del repositorio JPA.
 
- -Configuración de base de datos H2
+ -Desarrollo del servicio para registrar libros con campos obligatorios (Título, Autor, ISBN).
+
+ -Endpoint para creación y visualización inicial de libros.
 
 Al finalizar el primer sprint, se tendrá una API funcional con las operaciones CRUD básicas completamente implementadas, permitiendo crear, leer, actualizar y eliminar libros. Se dispondrá de un modelo de datos completo y normalizado para la gestión de libros, que incluirá todos los campos requeridos. Además, se entregará la base de datos H2 correctamente configurada y operativa, con la persistencia de datos asegurada.
 
