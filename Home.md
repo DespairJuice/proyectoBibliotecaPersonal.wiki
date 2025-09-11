@@ -1,4 +1,4 @@
-## **Biblioteca personal**
+## **Biblioteca Personal**
 ---
 
 Este proyecto consiste en la realización de una aplicación móvil de gestión de una biblioteca personal, para organizar y administrar libros de manera sencilla y estructurada, con información detallada como título, autor, ISBN, estado de lectura, calificación con estrellas y notas personales.
