@@ -10,6 +10,6 @@
 |HU007 | Confirmar eliminación | 2 |   |   | X |   ||[jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU008 | Validar campos | 2 |   |  |   | X |   |[jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |HU009 | Buscar libros por diferentes criterios | 8 |   |   |   | X |   | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
-|HU010 | Mostrar resultados de búsqueda | 3 |   |   |   |   | X | [jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
-|HU011 | Seleccionar resultados de búsqueda | 2 |   |   |   |   | X |[kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
+|HU010 | Mostrar resultados de búsqueda | 3 |   |   |   |   | X | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
+|HU011 | Seleccionar resultados de búsqueda | 2 |   |   |   |   | X |[jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 
