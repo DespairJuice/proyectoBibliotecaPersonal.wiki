@@ -1,2 +1,2 @@
-|HU|DEVELOPMENT 1|¿QUÉ HA HECHO?|¿EXISTE ALGÚN BLOQUEANTE?|¿QUÉ VOY A HACER?|
+|Hu|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
