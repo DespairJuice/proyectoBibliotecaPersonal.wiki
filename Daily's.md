@@ -11,5 +11,5 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 |Hu|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
 |HU001 |Ken Kagehira | | | |
-|HU002 |Juan José Nieto|Búsqueda de información para crear campos para añadir información personal al libro|No se ha desarrollado aún la funcionalidad de registro de libros|Campos de información adicional dentro de la funcionalidad de registro de libros|
+|HU002 |Juan José Nieto|Búsqueda de información para crear campos para añadir información personal al libro.|No se ha desarrollado aún la funcionalidad de registro de libros.|Campos de información adicional dentro de la funcionalidad de registro de libros.|
 |HU003 |Juan José Nieto| | | |
