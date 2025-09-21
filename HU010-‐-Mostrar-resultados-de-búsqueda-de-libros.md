@@ -1,0 +1,9 @@
+|Identificador | HU010|
+|-- | --|
+|Nombre | Mostrar resultados de búsqueda de libros|
+|Descripción | Como  usuario que realiza búsquedas quiero que el sistema me muestre los  resultados de manera clara para identificar fácilmente el libro que  busco.|
+|Criterios de aceptación | • Debe mostrar lista clara de resultados de búsqueda|
+||• Cada resultado debe mostrar: título, autor, ISBN y estado de lectura|
+||• El formato debe facilitar la identificación y selección|
+||• Debe mostrar mensaje claro cuando no hay resultados|
+||• Los resultados deben presentarse en lista estructurada similar a la pantalla principal|
