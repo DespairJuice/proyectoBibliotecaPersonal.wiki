@@ -5,4 +5,5 @@
 |Criterios de aceptación | • Debe validar campos obligatorios no vacíos|
 ||• Debe validar formato ISBN (ISBN-10 o ISBN-13 válido)|
 ||• Debe verificar que el ISBN sea único (excepto en edición del mismo libro)|
-||• Debe mostrar mensajes contextuales específicos para cada error• Debe impedir el guardado hasta que se corrijan los errores|
+||• Debe mostrar mensajes contextuales específicos para cada error|
+||• Debe impedir el guardado hasta que se corrijan los errores|
