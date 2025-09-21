@@ -1,6 +1,6 @@
 |Código|Nombre|Descripción|Responsable|
 |-|-|-|-|
-|[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU-001)|Registrar nuevo libro|Como usuario de la biblioteca quiero poder agregar un nuevo libro a mi colección para tener un registro organizado de mis libros||
+|[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)|Registrar nuevo libro|Como usuario de la biblioteca quiero poder agregar un nuevo libro a mi colección para tener un registro organizado de mis libros||
 |HU002|Añadir información opcional al libro|Como usuario detallista quiero poder agregar información adicional a mis libros para tener un registro más completo y personalizado||
 |HU003|Ver detalles completos del libro|Como usuario curioso quiero poder ver toda la información de un libro para conocer todos los detalles de mi ejemplar||
 |HU004|Editar información del libro|Como usuario que actualiza información quiero poder modificar los datos de mis libros para mantener mi biblioteca actualizada y corregir errores||
