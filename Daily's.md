@@ -1,4 +1,4 @@
-#### Daily 2. Fecha: 22/09/2025    -    Hora: 10:30 a.m.
+### Daily 2. Fecha: 22/09/2025    -    Hora: 10:30 a.m.
 ---
 
 Invitados - <Product Owner>
@@ -11,7 +11,7 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 |[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)|Juan José Nieto|Creación de persistencia <Entidades (Libro.java), Repositorios (RepositorioLibro.java)>|Ninguno.|Completar entidad Libro.|
 |[HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro)|Juan José Nieto|Creación de los atributos de la entidad Libro y el Repositorio de la entidad Libro con JPA |Ninguno.|Completar repositorio Libro.|
 
-#### Daily 1. Fecha: 18/09/2025    -    Hora: 9:30 a.m.
+### Daily 1. Fecha: 18/09/2025    -    Hora: 9:30 a.m.
 ---
 
 Invitados - <Product Owner>
