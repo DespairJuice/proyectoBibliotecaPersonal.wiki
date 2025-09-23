@@ -15,7 +15,7 @@
 
 ---
 
-##Sprint Backlog 1
+**Sprint Backlog 1**
 |Código | Historia de Usuario | PHU | Responsable|
 |-- | -- | -- | --|
 |[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)| Registrar nuevo libro | 8 | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
