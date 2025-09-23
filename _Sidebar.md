@@ -7,4 +7,7 @@
 * [Requerimientos funcionales](Requerimientos-funcionales)
 * [Historias de usuario](Historias-de-usuario)
 * [Backlog](Backlog)
+
+---------
+#### Formatos
 * [Daily's](Daily's)
