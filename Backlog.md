@@ -27,12 +27,12 @@ HU001 - Registrar nuevo libro
 |ID | Actividad | Horas Estimadas|
 |-- | -- | --|
 |1.1 | Verificar e investigar informaciones para base de datos| 3|
-|1.2 | Diseñar validación campos obligatorios | 4|
+|1.2 | Diseñar validación campos obligatorios | 3|
 |1.3 | Programar lógica de guardado en base de datos | 5|
 |1.4 | Desarrollar integración frontend-backend | 4|
 |1.5 | Implementar cierre automático del modal | 1|
 |1.6 | Realizar pruebas unitarias | 2|
-|Subtotal HU001 |   | 19 horas|
+|Subtotal HU001 |   | 18 horas|
 
 HU002 - Añadir información opcional
 |ID | Actividad | Horas Estimadas|
