@@ -32,8 +32,7 @@ HU001 - Registrar nuevo libro
 |1.4 | Desarrollar integración frontend-backend | 4|
 |1.5 | Implementar cierre automático del modal | 1|
 |1.6 | Realizar pruebas unitarias | 2|
-|1.7 | Documentación técnica | 1|
-|Subtotal HU001 |   | 20 horas|
+|Subtotal HU001 |   | 19 horas|
 
 HU002 - Añadir información opcional
 |ID | Actividad | Horas Estimadas|
