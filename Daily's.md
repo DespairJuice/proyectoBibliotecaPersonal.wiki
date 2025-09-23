@@ -5,7 +5,7 @@ Invitados - <Product Owner>
 
 Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 
-|Hu|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|HU|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
 |[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)|Ken Kagehira |Revisión e investigación para diseño de backend y validación de campos obligatorios.|Falta de información sobre cierre automático del modal. |Implementar Backend y base de datos para registrar los libros|
 |[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)|Juan José Nieto|Creación de persistencia <Entidades (Libro.java), Repositorios (RepositorioLibro.java)>|Ninguno.|Completar entidad Libro.|
