@@ -8,5 +8,5 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 |Hu|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
 |HU001 |Ken Kagehira |Revisión e investigación para diseño de backend y validación de campos obligatorios.|Falta de información sobre cierre automático del modal. |Implementar Backend y base de datos para registrar los libros|
-|HU002 |Juan José Nieto|Creación de persistencia <Entidades (Libro.java), Repositorios (RepositorioLibro.java)>|Ninguno.|Crear los atributos de la entidad Libro y el repositorio de la entidad Libro con JPA|
-|HU003 |Juan José Nieto| | | |
+|HU002 |Juan José Nieto|Creación de persistencia <Entidades (Libro.java), Repositorios (RepositorioLibro.java)>|Ninguno.|Completar entidad Libro.|
+|HU003 |Juan José Nieto|Creación de los atributos de la entidad Libro y el repositorio de la entidad Libro con JPA |Ninguno.|Completar repositorio Libro.|
