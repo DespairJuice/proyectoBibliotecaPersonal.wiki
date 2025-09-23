@@ -1,4 +1,4 @@
-#### Daily 1. Fecha: 18/09/2025    -    Hora: 9:30 a.m.
+#### Daily 2. Fecha: 22/09/2025    -    Hora: 10:30 a.m.
 ---
 
 Invitados - <Product Owner>
