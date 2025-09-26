@@ -7,3 +7,4 @@
 ||• Debe ofrecer opciones "Aceptar" para proceder y "Cancelar" para abortar|
 ||• El diálogo debe superponer la interfaz actual|
 ||• No debe eliminarse el libro sin confirmación explícita|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock07.PNG)|
