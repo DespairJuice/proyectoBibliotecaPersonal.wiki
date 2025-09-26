@@ -7,3 +7,4 @@
 ||• Debe verificar que el ISBN sea único (excepto en edición del mismo libro)|
 ||• Debe mostrar mensajes contextuales específicos para cada error|
 ||• Debe impedir el guardado hasta que se corrijan los errores|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock08.PNG)|
