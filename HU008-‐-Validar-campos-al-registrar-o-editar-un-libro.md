@@ -8,3 +8,14 @@
 ||• Debe mostrar mensajes contextuales específicos para cada error|
 ||• Debe impedir el guardado hasta que se corrijan los errores|
 |Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock08.PNG)|
+
+## Revisión
+| Criterio     | Comentario     | Realizado por | Solucionado |
+|--------------|----------------|---------------|-------------|
+| Completo     | << Comentario >> | @usuario      | << Si/No >> |
+| Consistente  | << Comentario >> | @usuario      | << Si/No >> |
+| Negociable   | << Comentario >> | @usuario      | << Si/No >> |
+| Valiosa      | << Comentario >> | @usuario      | << Si/No >> |
+| Estimable    | << Comentario >> | @usuario      | << Si/No >> |
+| Pequeña      | << Comentario >> | @usuario      | << Si/No >> |
+| Comprobable  | << Comentario >> | @usuario      | << Si/No >> |
