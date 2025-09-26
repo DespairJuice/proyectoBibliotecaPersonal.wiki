@@ -8,8 +8,8 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 |HU|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
 |[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)|Ken Kagehira |Desarrollar Frontend en Flutter|Obtuve un error sobre servicio API, conexión entre Backend y Frontend fallida.|Investigar y solucionar el error.|
-|[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)|Juan José Nieto||Ninguno.||
-|[HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro)|Juan José Nieto| |Ninguno.||
+|[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)|Juan José Nieto|Implementar pantalla principal con botones "Agregar Libro" y "Buscar libro"|Ninguno.|Implementación de formulario para agregar un libro.|
+|[HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro)|Juan José Nieto|Implementar lista dinámica para mostrar los libros guardados|Búsqueda de información y código tomó alrededor de 4 horas|Crear una página que muestre los detalles del libro guardado, junto con un botón "Eliminar" y "Editar Libro"|
 
 ### Daily 2. Fecha: 22/09/2025    -    Hora: 10:30 a.m.
 ---
@@ -21,8 +21,8 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 |HU|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
 |[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)|Ken Kagehira |Implementación de base de datos para libros (con Render) | Ninguno.|Desarrollar el frontend e integrar con backend|
-|[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)|Juan José Nieto||Ninguno.||
-|[HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro)|Juan José Nieto||Ninguno.||
+|[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)|Juan José Nieto|Creación completa de controlador (LibroControlador.java) y servicio completo (LibroServicio.java)|Ninguno.|Crear un servicio web para conexión entre Backend y Frontend|
+|[HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro)|Juan José Nieto|Configuración de application.properties para la conexión con la base de datos en Render|No pude establecer la conexión con render.|Revisar y corregir credenciales de usuario y contraseña, revisar archivo .env|
 
 ### Daily 1. Fecha: 18/09/2025    -    Hora: 9:30 a.m.
 ---
