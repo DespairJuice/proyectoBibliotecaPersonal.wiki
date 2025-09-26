@@ -1,4 +1,4 @@
-### Daily 3. Fecha: 25/09/2025    -    Hora: 10:30 a.m.
+### Daily 3. Fecha: 25/09/2025    -    Hora: 7:00 p.m.
 ---
 
 Invitados - <Product Owner>
