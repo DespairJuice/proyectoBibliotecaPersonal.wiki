@@ -10,4 +10,4 @@
 ||• Al guardar exitosamente, el formulario debe cerrarse y el libro aparecer en la lista principal|
 ||• Debe mostrarse mensaje flotante de confirmación al guardar exitosamente|
 ||• En caso de error, mostrar mensaje contextual específico indicando el problema|
-|Mockups|![alt](https://drive.google.com/file/d/13ZIoHwAhEJuaoVISMAgyQLnOF3qF1tOu/view?usp=drive_link)|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock01.PNG)|
