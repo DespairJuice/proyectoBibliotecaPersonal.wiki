@@ -5,4 +5,5 @@
 |Criterios de aceptación | • Debe mostrar diálogo modal de confirmación al presionar "Eliminar"|
 ||• El mensaje debe ser claro: "¿Está seguro de eliminar este libro permanentemente?"|
 ||• Debe ofrecer opciones "Aceptar" para proceder y "Cancelar" para abortar|
-||• El diálogo debe superponer la interfaz actual• No debe eliminarse el libro sin confirmación explícita|
+||• El diálogo debe superponer la interfaz actual|
+||• No debe eliminarse el libro sin confirmación explícita|
