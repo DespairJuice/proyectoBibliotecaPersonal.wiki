@@ -8,3 +8,14 @@
 ||• El diálogo debe superponer la interfaz actual|
 ||• No debe eliminarse el libro sin confirmación explícita|
 |Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock07.PNG)|
+
+## Revisión
+| Criterio     | Comentario     | Realizado por | Solucionado |
+|--------------|----------------|---------------|-------------|
+| Completo     | << Comentario >> | @usuario      | << Si/No >> |
+| Consistente  | << Comentario >> | @usuario      | << Si/No >> |
+| Negociable   | << Comentario >> | @usuario      | << Si/No >> |
+| Valiosa      | << Comentario >> | @usuario      | << Si/No >> |
+| Estimable    | << Comentario >> | @usuario      | << Si/No >> |
+| Pequeña      | << Comentario >> | @usuario      | << Si/No >> |
+| Comprobable  | << Comentario >> | @usuario      | << Si/No >> |
