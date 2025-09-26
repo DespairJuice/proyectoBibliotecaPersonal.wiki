@@ -8,3 +8,4 @@
 ||• Debe mostrar notas personales completas (si existe)|
 ||• Debe mostrar fecha de última actualización (si aplica)|
 ||• Debe mostrar imagen de portada (con predeterminada si no existe)|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock03.PNG)|
