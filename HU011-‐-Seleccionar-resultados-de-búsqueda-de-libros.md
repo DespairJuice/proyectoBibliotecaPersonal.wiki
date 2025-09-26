@@ -7,3 +7,4 @@
 ||• Debe incluir todos los campos (obligatorios y opcionales)|
 ||• Debe mostrar fecha de última actualización|
 ||• Debe permitir edición y eliminación como en vista principal|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock11.PNG)|
