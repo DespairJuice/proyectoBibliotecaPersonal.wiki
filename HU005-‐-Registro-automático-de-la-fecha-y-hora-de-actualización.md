@@ -6,3 +6,4 @@
 ||• Debe mostrar etiqueta "Última actualización" en vista de detalles|
 ||• El formato debe ser legible para usuarios (ej: "12/03/2024 15:30")|
 ||• La información debe mostrarse de forma permanente en la vista de detalles|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock05.PNG)|
