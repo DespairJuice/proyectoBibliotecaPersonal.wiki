@@ -7,3 +7,4 @@
 ||• El formato debe facilitar la identificación y selección|
 ||• Debe mostrar mensaje claro cuando no hay resultados|
 ||• Los resultados deben presentarse en lista estructurada similar a la pantalla principal|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock10.PNG)|
