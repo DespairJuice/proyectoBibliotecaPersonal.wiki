@@ -8,3 +8,4 @@
 ||• Los campos opcionales deben estar claramente diferenciados visualmente|
 ||• Los campos omitidos deben guardarse como valores nulos/vacíos|
 ||• Los campos opcionales no deben afectar la validación de campos obligatorios|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock02.PNG)|
