@@ -7,7 +7,7 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 
 |HU|Development 1|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
-|[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)|Ken Kagehira |Desarrollar Frontend en Flutter|Obtuve un error sobre servicio API, conexión entre Backend y Frontend fallida.|Investigar y solucionar el error.|
+|[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)|Ken Kagehira |Desarrollar mockups y Frontend en Flutter.|Obtuve un error sobre servicio API, conexión entre Backend y Frontend fallida.|Investigar y solucionar el error.|
 |[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)|Juan José Nieto|Implementar pantalla principal con botones "Agregar Libro" y "Buscar libro"|Ninguno.|Implementación de formulario para agregar un libro.|
 |[HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro)|Juan José Nieto|Implementar lista dinámica para mostrar los libros guardados|Búsqueda de información y código tomó alrededor de 4 horas|Crear una página que muestre los detalles del libro guardado, junto con un botón "Eliminar" y "Editar Libro"|
 
