@@ -7,3 +7,4 @@
 ||• Debe actualizar permanentemente el título tras validación exitosa|
 ||• Los cambios deben reflejarse en la vista de detalles y lista principal|
 ||• En caso de error, debe mostrar mensaje indicando que el título es obligatorio|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock04.PNG)|
