@@ -7,3 +7,4 @@
 ||• Debe permitir búsqueda por ISBN completo|
 ||• La búsqueda no debe distinguir mayúsculas/minúsculas|
 ||• Debe aceptar coincidencias parciales en título y autor|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock09.PNG)|
