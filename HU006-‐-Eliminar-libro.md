@@ -6,3 +6,4 @@
 ||• Debe eliminar permanentemente todos los datos del libro|
 ||• La lista principal debe actualizarse tras la eliminación|
 ||• Debe redirigir a la lista principal tras eliminación exitosa|
+|Mockups|![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Mock06.PNG)|
