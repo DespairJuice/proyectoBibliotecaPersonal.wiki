@@ -8,7 +8,7 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 |HU|Development 2|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
 |[HU004](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU004-%E2%80%90-Editar-informaci%C3%B3n-del-libro)|Juan José Nieto |Implementar la función para modificar los libros guardados.|Ninguno.|Probar la modificación en varios libros. |
-|[HU005](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU005-%E2%80%90-Registro-autom%C3%A1tico-de-la-fecha-y-hora-de-actualizaci%C3%B3n)|Ken Kagehira|Implementar autodetección de tiempo local. | Ninguno. |Revisar el registro (en Backend) e investigar formas de mostrar en Frontend|
+|[HU005](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU005-%E2%80%90-Registro-autom%C3%A1tico-de-la-fecha-y-hora-de-actualizaci%C3%B3n)|Ken Kagehira|Implementar autodetección de tiempo local y registrar. | Ninguno. |Revisar el registro (en Backend) e investigar formas de mostrar en Frontend|
 
 ---
 ### Daily 3. Fecha: 25/09/2025    -    Hora: 7:00 p.m.
