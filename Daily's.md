@@ -1,4 +1,5 @@
 ---
+Sprint 2
 ### Daily 4. Fecha: 30/09/2025    -    Hora: 3:00 p.m.
 
 Invitados - <Product Owner>
