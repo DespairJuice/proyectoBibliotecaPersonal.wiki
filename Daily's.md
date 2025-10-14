@@ -8,7 +8,7 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 
 |HU|Development 2|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |-|-|-|-|-|
-|[HU004](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU004-%E2%80%90-Editar-informaci%C3%B3n-del-libro)|Juan José Nieto |Pequeño ajuste en backend para modificación de los libros guardados.|Ninguno.|Volver a probar la modificación y verificar que funcione correctamente. |
+|[HU004](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU004-%E2%80%90-Editar-informaci%C3%B3n-del-libro)|Juan José Nieto |Pequeño ajuste en backend para modificación de los libros guardados.|Ninguno.|Volver a probar la modificación y verificar que funcione correctamente. Y revisar la actualización de Render (Limite: 24 de Octubre) |
 |[HU005](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU005-%E2%80%90-Registro-autom%C3%A1tico-de-la-fecha-y-hora-de-actualizaci%C3%B3n)|Ken Kagehira|Cambios de muestra en frontend el tiempo local y registro. | Ninguno. |Revisar el registro en Frontend|
 
 ---
