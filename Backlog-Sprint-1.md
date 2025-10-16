@@ -4,9 +4,11 @@
 |[HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro)| Registrar nuevo libro | 8 | [kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
 |[HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro)| Añadir información opcional al libro | 5 |[jnietor4@ucentral.edu.co](mailto:jnietor4@ucentral.edu.co)|
 |[HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro)| Ver detalles completos del libro | 5 |[kkagehirak@ucentral.edu.co](mailto:kkagehirak@ucentral.edu.co)|
-|Total PHU Sprint 1 |   | 18 |  
+|Total PHU Sprint 1 |   | 18 |
 
-HU001 - Registrar nuevo libro
+---
+
+***HU001 - Registrar nuevo libro***
 |ID | Actividad | Horas Estimadas|
 |-- | -- | --|
 |1.1 | Verificar e investigar informaciones para base de datos| 3|
@@ -17,7 +19,7 @@ HU001 - Registrar nuevo libro
 |1.6 | Realizar pruebas unitarias | 2|
 |Subtotal HU001 |   | 18 horas|
 
-HU002 - Añadir información opcional
+***HU002 - Añadir información opcional***
 |ID | Actividad | Horas Estimadas|
 |-- | -- | --|
 |2.1 | Diseñar componente lista desplegable para estado lectura | 2|
@@ -27,7 +29,7 @@ HU002 - Añadir información opcional
 |2.5 | Pruebas de validación campos opcionales | 1|
 |Subtotal HU002 |   | 9 horas|
 
-HU003 - Ver detalles completos
+***HU003 - Ver detalles completos***
 |ID | Actividad | Horas Estimadas|
 |-- | -- | --|
 |3.1 | Diseñar vista de detalles | 3|
