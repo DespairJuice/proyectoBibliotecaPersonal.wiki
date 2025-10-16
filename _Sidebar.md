@@ -7,9 +7,10 @@
 * [Requerimientos funcionales](Requerimientos-funcionales)
 * [Historias de usuario](Historias-de-usuario)
 * [Backlog](Backlog)
+---------
+### Desarrollo
 * [Backlog Sprint 1](Backlog-Sprint-1)
 * [Backlog Sprint 2](Backlog-Sprint-2)
-
 ---------
 ### Seguimiento
 * [Daily's Sprint 1](Daily's-Sprint-1)
