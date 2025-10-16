@@ -10,4 +10,4 @@
 
 ---------
 #### Formatos
-* [Daily's](Daily's)
+* [Daily's Sprint 1](Daily's Sprint 1)
