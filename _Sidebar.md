@@ -11,7 +11,7 @@
 * [Backlog Sprint 1](Backlog-Sprint-1)
 * [Backlog Sprint 2](Backlog-Sprint-2)
 ---------
-### Seguimiento
+### Formatos
 * [Daily's Sprint 1](Daily's-Sprint-1)
 * [Daily's Sprint 2](Daily's-Sprint-2)
 ---------
