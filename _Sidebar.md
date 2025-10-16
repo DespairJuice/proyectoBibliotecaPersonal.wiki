@@ -1,4 +1,4 @@
-#### Modelo Conceptual
+# Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 * [Metodología](Metodología)
 
