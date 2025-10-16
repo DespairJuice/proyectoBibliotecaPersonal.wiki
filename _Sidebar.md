@@ -1,9 +1,9 @@
-# Modelo Conceptual
+### Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 * [Metodología](Metodología)
 
 ---------
-#### Análisis
+### Análisis
 * [Requerimientos funcionales](Requerimientos-funcionales)
 * [Historias de usuario](Historias-de-usuario)
 * [Backlog](Backlog)
@@ -11,6 +11,6 @@
 * [Backlog Sprint 2](Backlog-Sprint-2)
 
 ---------
-#### Seguimiento
+### Seguimiento
 * [Daily's Sprint 1](Daily's-Sprint-1)
 * [Daily's Sprint 2](Daily's-Sprint-2)
