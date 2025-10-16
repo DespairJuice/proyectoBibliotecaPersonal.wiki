@@ -12,7 +12,7 @@ Asistentes - <(Developers) Ken Kagehira / Juan José Nieto>
 |[HU005](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU005-%E2%80%90-Registro-autom%C3%A1tico-de-la-fecha-y-hora-de-actualizaci%C3%B3n)|Ken Kagehira|Cambios de muestra en frontend el tiempo local y registro. | Ninguno. |Crear Frontend amigable (que pueda ver claramente las fechas de actualización)|
 
 ---
-### Daily 2. Fecha: 14/10/2025    -    Hora: 3:00 p.m.
+### Daily 2. Fecha: 14/10/2025    -    Hora: 9:00 a.m.
 
 Invitados - <Product Owner>
 
