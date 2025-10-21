@@ -1,4 +1,4 @@
-### Daily 1. Fecha: 21/10/2025    -    Hora: 9:30 a.m.
+### Daily 1. Fecha: 00/00/2025    -    Hora: 9:30 a.m.
 
 Invitados - <Product Owner>
 
