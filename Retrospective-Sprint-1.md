@@ -1,8 +1,4 @@
-# Retrospectiva - Sprint 1
-
 ## Tabla de Retrospectiva
-
-**Integrantes:** Ken / Juan José  
 
 | ¿Qué hicimos bien? | ¿Qué hicimos mal? | ¿Qué aprendimos? | ¿Qué deberíamos cambiar? |
 |--------------------|-------------------|------------------|---------------------------|
