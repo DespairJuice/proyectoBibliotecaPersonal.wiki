@@ -4,8 +4,8 @@
 
 | Campo | Detalle |
 |-------|---------|
-| Fecha | 22 de Octubre |
-| Hora | 8:30 PM |
+| Fecha | 23 de Octubre |
+| Hora | 9:00 AM |
 | Participantes | Developers: Ken Kagehira Kagehira, Juan Jose Nieto Rojas|
 
 ## Objetivo del Sprint
