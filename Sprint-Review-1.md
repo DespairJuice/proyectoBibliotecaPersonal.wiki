@@ -43,7 +43,7 @@ El objetivo fue implementar la configuración inicial del proyecto y el flujo co
 - Navegación entre lista principal y vista de detalles
 
 ## Demostración
-[Enlace al video]
+[Video de demostración](https://drive.google.com/file/d/1pOK4aGv6BHQkPhWmQHC7KhcbToj58IGX/view?usp=sharing)
 
 ## Cumplimiento del Sprint
 
