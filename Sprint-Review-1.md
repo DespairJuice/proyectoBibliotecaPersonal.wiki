@@ -36,6 +36,12 @@ El objetivo fue implementar la configuración inicial del proyecto y el flujo co
 - Creación de endpoints REST para registro y consulta
 - Validaciones de formato ISBN y campos obligatorios
 
+### Frontend
+- Implementación de formulario emergente para registro
+- Vista de detalles completos con todos los campos
+- Validaciones en tiempo real
+- Navegación entre lista principal y vista de detalles
+
 ## Demostración
 [Enlace al video]
 
