@@ -16,9 +16,9 @@ El objetivo fue implementar la configuración inicial del proyecto y el flujo co
 
 | Código | Nombre de la Historia | Estado | Responsable |
 |--------|----------------------|--------|-------------|
-| HU001 | Registrar nuevo libro | Completada  | kkagehirak@ucentral.edu.co |
-| HU002 | Añadir información opcional al libro | Completada  | jinetor4@ucentral.edu.co |
-| HU003 | Ver detalles completos del libro | Completada  | kkagehirak@ucentral.edu.co |
+| [HU001](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU001-%E2%80%90-Registrar-nuevo-libro) | Registrar nuevo libro | Completada  | kkagehirak@ucentral.edu.co |
+| [HU002](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU002-%E2%80%90-A%C3%B1adir-informaci%C3%B3n-opcional-al-libro) | Añadir información opcional al libro | Completada  | jinetor4@ucentral.edu.co |
+| [HU003](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU003-%E2%80%90-Ver-detalles-completos-del-libro) | Ver detalles completos del libro | Completada  | kkagehirak@ucentral.edu.co |
 
 ## Requerimientos Funcionales Implementados
 
