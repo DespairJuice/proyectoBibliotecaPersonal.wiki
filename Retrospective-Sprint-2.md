@@ -1,5 +1,3 @@
-# Retrospectiva - Sprint 2
-
 ## Tabla de Retrospectiva
 
 | ¿Qué hicimos bien? | ¿Qué hicimos mal? | ¿Qué aprendimos? | ¿Qué deberíamos cambiar? |
