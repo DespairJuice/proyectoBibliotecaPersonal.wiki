@@ -17,7 +17,7 @@
 * [Daily's Sprint 2](Daily's-Sprint-2)
 * [Daily's Sprint 3](Daily's-Sprint-3)
 ---------
-### Retrospective
+### Retrospectiva
 * [Retrospective Sprint 1](Retrospective-Sprint-1)
 * [Retrospective Sprint 2](Retrospective-Sprint-2)
 ---------
