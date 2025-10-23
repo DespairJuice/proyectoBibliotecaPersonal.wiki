@@ -29,87 +29,78 @@ Backlog del Sprint:
 
 - Endpoint para creación y visualización inicial de libros.
 
+Historias de Usuario: HU001, HU002, HU003
+
+Requerimientos Funcionales (RQs): RQ-1, RQ-2, RQ-3
+
 **Entregable:** Proyecto con la base configurada y funcionalidad para registrar libros de manera básica y visualizarlos en la lista principal.
 
 ------------------------------------------
-**SPRINT 2: Gestión completa de libros (CRUD básico)**
+**SPRINT 2: Edición de libros y registro de actualizaciones**
 
-*Objetivo: Completar todas las operaciones principales sobre los libros registrados*
+*Objetivo: Implementar la funcionalidad completa de edición de libros y el registro automático de cambios.*
 
 Backlog del Sprint:
 
-- Implementación de consulta de detalles completos de un libro (RQ-3).
+- Desarrollo de la funcionalidad para editar información de los libros: título, autor e ISBN.
 
-- Desarrollo de la funcionalidad para editar información de los libros: título, autor e ISBN (RQ-4, RQ-5, RQ-6).
+- Registro automático de la fecha y hora de la última actualización.
 
-- Validación de unicidad y formato correcto del ISBN (RQ-12, RQ-13).
+- Validación de unicidad y formato correcto del ISBN durante la edición.
 
-- Eliminación de libros con confirmación de acción (RQ-11).
+- Actualización de la vista de detalles y lista principal con los cambios realizados.
 
-- Registro automático de la fecha y hora de la última actualización (RQ-10).
+Historias de Usuario: HU004, HU005
 
-**Entregable:** API completa con operaciones CRUD totalmente funcionales y validadas, con control de ISBN y marca de tiempo implementada.
+Requerimientos Funcionales (RQs): RQ-4, RQ-5, RQ-6, RQ-10, RQ-12, RQ-13
+
+**Entregable:** API con capacidad para editar la información de los libros y que registra automáticamente la fecha y hora de cada actualización.
 
 ------------------------------------------
-**SPRINT 3: Estados de lectura y calificaciones**
+**SPRINT 3: Eliminación, validación y sistema de búsqueda**
 
-*Objetivo: Incorporar características de organización y valoración de libros*
+*Objetivo: Completar el CRUD con eliminación segura, robustecer las validaciones e implementar el sistema de búsqueda básico.*
 
 Backlog del Sprint:
 
-- Implementación de sistema de estados de lectura (Por leer, Leyendo, Leído) (RQ-7).
+- Implementación de la eliminación de libros con confirmación de acción.
 
-- Creación de sistema de calificación de libros con estrellas (1 a 5) (RQ-8).
+- Validación completa de campos en todos los formularios.
 
-- Mostrar estado de lectura y rating en la lista principal y vista de detalles.
+- Desarrollo del sistema de búsqueda por diferentes criterios (título, autor, ISBN).
 
-- Validación de consistencia de datos al modificar información de los libros.
+- Implementación de filtros por estado de lectura y calificación.
 
-**Entregable:** Gestión de estados de lectura y calificación integrada al modelo, con visualización clara en la lista de libros y en la vista de detalles.
+- Implementación de sistema de estados de lectura y calificación con estrellas.
+
+Historias de Usuario: HU006, HU007, HU008, HU009
+
+Requerimientos Funcionales (RQs): RQ-7, RQ-8, RQ-11, RQ-14, RQ-15, RQ-16, RQ-17, RQ-18
+
+**Entregable:** Sistema con eliminación de libros (con confirmación), validación de campos robustecida, gestión de estados y calificaciones, y funcionalidad de búsqueda y filtrado básico.
 
 ------------------------------------------
-**SPRINT 4: Búsqueda y filtros avanzados**
+**SPRINT 4: Visualización de resultados y funcionalidades para complementar**
 
-*Objetivo: Facilitar la localización de libros dentro de la biblioteca*
-
-Backlog del Sprint:
-
-- Implementar búsqueda por título (RQ-14).
-
-- Implementar búsqueda por autor (RQ-15).
-
-- Implementar búsqueda por ISBN (RQ-16).
-
-- Mostrar resultados de búsqueda en formato de lista con los datos principales (RQ-19).
-
-- Posibilidad de seleccionar un resultado para ver sus detalles completos (RQ-20).
-
-- Implementar filtro por estado de lectura (RQ-17).
-
-- Implementar filtro por calificación mínima (RQ-18).
-
-**Entregable:** Sistema de búsqueda y filtrado con visualización clara de resultados, insensible a mayúsculas y con coincidencias parciales, que permite localizar libros de forma precisa y acceder a su información completa.
-
-------------------------------------------
-**SPRINT 5: Notas personales y optimización del sistema**
-
-*Objetivo: Agregar funcionalidades de personalización y preparar el sistema para producción*
+*Objetivo: Completar el sistema de búsqueda e implementar las funcionalidades finales de visualización y personalización.*
 
 Backlog del Sprint:
 
-- Implementar sistema de notas personales para cada libro (RQ-9).
+- Implementación de la visualización de resultados de búsqueda en formato de lista.
 
-- Edición de notas en tiempo real.
+- Desarrollo de la funcionalidad para seleccionar resultados y ver detalles completos.
 
-- Validación avanzada de ISBN en todos los procesos.
+- Implementación del sistema de notas personales para cada libro.
 
-- Prevención definitiva de duplicados en la base de datos.
+- Optimización final de consultas y rendimiento.
 
-- Optimización de consultas y rendimiento.
+- Manejo mejorado de errores con mensajes claros.
 
-- Manejo mejorado de errores con mensajes claros y orientados al usuario.
+Historias de Usuario: HU010, HU011
 
-**Entregable:** Sistema enriquecido con notas personales, optimizado en validaciones y rendimiento, con una experiencia de uso confiable y lista para despliegue en un entorno productivo.
+Requerimientos Funcionales (RQs): RQ-9, RQ-19, RQ-20
+
+**Entregable:** Sistema de búsqueda completo que muestra resultados en lista y permite acceso a detalles, con funcionalidades de notas personales y optimizado para rendimiento.
 
 --------------------------------------
 # Herramientas y Tecnologías de Apoyo
@@ -118,8 +109,8 @@ Backend: Spring Boot
 
 Frontend: Flutter
 
-Base de Datos: H2 (desarrollo) y PostgreSQL (producción)
+Base de Datos: H2 (desarrollo) y PostgreSQL (producción) con Render
 
-Entorno de Desarrollo: IntelliJ IDEA
+Entorno de Desarrollo: Visual Studio Code
 
-Para el desarrollo del proyecto se utiliza Spring Boot en el backend, elegido por su robustez, facilidad de configuración y amplio soporte en la creación de APIs REST. El frontend se desarrolla con Flutter, ya que permite construir aplicaciones móviles multiplataforma con un solo código, optimizando tiempo y asegurando un buen rendimiento. En cuanto a la base de datos, se emplea H2 en la etapa de desarrollo por su ligereza y facilidad de pruebas, mientras que en producción se contempla PostgreSQL por su estabilidad y escalabilidad. Como entorno de trabajo, el equipo utiliza IntelliJ IDEA, que ofrece integración nativa con Spring Boot y herramientas avanzadas para mejorar la productividad.
+Para el desarrollo del proyecto se utiliza Spring Boot en el backend, elegido por su robustez, facilidad de configuración y amplio soporte en la creación de APIs REST. El frontend se desarrolla con Flutter, ya que permite construir aplicaciones móviles multiplataforma con un solo código, optimizando tiempo y asegurando un buen rendimiento. En cuanto a la base de datos, se emplea H2 en la etapa de desarrollo por su ligereza y facilidad de pruebas, mientras que en producción se contempla PostgreSQL por su estabilidad y escalabilidad. Como entorno de trabajo, el equipo utiliza Visual Srudio Code, que ofrece integración nativa con Spring Boot y herramientas avanzadas para mejorar la productividad.
