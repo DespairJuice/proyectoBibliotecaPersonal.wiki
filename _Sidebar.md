@@ -9,9 +9,7 @@
 ---------
 ### Desarrollo
 * [Backlog Sprint 1](Backlog-Sprint-1)
-* [Sprint Review 1](Sprint-Review-1)
 * [Backlog Sprint 2](Backlog-Sprint-2)
-* [Sprint Review 2](Sprint-Review-2)
 * [Backlog Sprint 3](Backlog-Sprint-3)
 ---------
 ### Formatos
@@ -19,3 +17,6 @@
 * [Daily's Sprint 2](Daily's-Sprint-2)
 * [Daily's Sprint 3](Daily's-Sprint-3)
 ---------
+### Sprint Review
+* [Sprint Review 1](Sprint-Review-1)
+* [Sprint Review 2](Sprint-Review-2)
