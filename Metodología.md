@@ -57,9 +57,9 @@ Requerimientos Funcionales (RQs): RQ-4, RQ-5, RQ-6, RQ-10, RQ-12, RQ-13
 **Entregable:** API con capacidad para editar la información de los libros y que registra automáticamente la fecha y hora de cada actualización.
 
 ------------------------------------------
-**SPRINT 3: Eliminación, validación y sistema de búsqueda**
+**SPRINT 3: Eliminación, validación y sistema de búsqueda + Visualización de resultados y funcionalidades para complementar**
 
-*Objetivo: Completar el CRUD con eliminación segura, robustecer las validaciones e implementar el sistema de búsqueda básico.*
+*Objetivos: Completar el CRUD con eliminación segura, robustecer las validaciones e implementar el sistema de búsqueda básico. Completar el sistema de búsqueda e implementar las funcionalidades finales de visualización y personalización.*
 
 Backlog del Sprint:
 
@@ -73,19 +73,6 @@ Backlog del Sprint:
 
 - Implementación de sistema de estados de lectura y calificación con estrellas.
 
-Historias de Usuario: HU006, HU007, HU008, HU009
-
-Requerimientos Funcionales (RQs): RQ-7, RQ-8, RQ-11, RQ-14, RQ-15, RQ-16, RQ-17, RQ-18
-
-**Entregable:** Sistema con eliminación de libros (con confirmación), validación de campos robustecida, gestión de estados y calificaciones, y funcionalidad de búsqueda y filtrado básico.
-
-------------------------------------------
-**SPRINT 4: Visualización de resultados y funcionalidades para complementar**
-
-*Objetivo: Completar el sistema de búsqueda e implementar las funcionalidades finales de visualización y personalización.*
-
-Backlog del Sprint:
-
 - Implementación de la visualización de resultados de búsqueda en formato de lista.
 
 - Desarrollo de la funcionalidad para seleccionar resultados y ver detalles completos.
@@ -96,13 +83,15 @@ Backlog del Sprint:
 
 - Manejo mejorado de errores con mensajes claros.
 
-Historias de Usuario: HU010, HU011
+Historias de Usuario: HU006, HU007, HU008, HU009, HU010, HU011
 
-Requerimientos Funcionales (RQs): RQ-9, RQ-19, RQ-20
+Requerimientos Funcionales (RQs): RQ-7, RQ-8, RQ-11, RQ-14, RQ-15, RQ-16, RQ-17, RQ-18, RQ-9, RQ-19, RQ-20
 
-**Entregable:** Sistema de búsqueda completo que muestra resultados en lista y permite acceso a detalles, con funcionalidades de notas personales y optimizado para rendimiento.
+**Entregable:** Sistema con eliminación de libros (con confirmación), validación de campos robustecida, gestión de estados y calificaciones, y funcionalidad de búsqueda y filtrado básico.
+Sistema de búsqueda completo que muestra resultados en lista y permite acceso a detalles, con funcionalidades de notas personales y optimizado para rendimiento.
 
---------------------------------------
+------------------------------------------
+
 # Herramientas y Tecnologías de Apoyo
 
 Backend: Spring Boot
