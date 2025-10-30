@@ -7,22 +7,3 @@
 
 ---
 
-***HU004 - Editar información del libro***
-|ID | Actividad | Horas Estimadas|
-|-- | -- | --|
-|4.1 | Implementar botón "Editar" en vista detalles | 1|
-|4.2 | Crear modo edición con campos editables | 4|
-|4.3 | Programar validación campos en edición | 3|
-|4.4 | Desarrollar lógica de actualización | 4|
-|4.5 | Sincronizar cambios en todas las vistas | 3|
-|4.6 | Pruebas de funcionalidad de edición | 2|
-|Subtotal HU004 |   | 17 horas|
-
-***HU005 - Validar ISBN único***
-|ID | Actividad | Horas Estimadas|
-|-- | -- | --|
-|5.1 | Implementar registro automático de timestamp | 2|
-|5.2 | Mostrar fecha/hora en formato legible | 1|
-|5.3 | Actualizar en todas las operaciones de edición | 1|
-|Subtotal HU005 |   | 4 horas|
-
