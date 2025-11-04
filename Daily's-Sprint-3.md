@@ -1,3 +1,20 @@
+## Daily 3. Fecha: 04/11/2025 - Hora: 9:30 a.m.
+
+**Invitados** - 
+
+**Asistentes** - <(Developers) Ken Kagehira / Juan José Nieto>
+
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|----|-----------|----------------|--------------------------|-------------------|
+|[HU006](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU006-%E2%80%90-Eliminar-libro)| Ken Kagehira | Implementar lógica de eliminación en backend | Error al actualizar la lista después de eliminar | Solucionar problema de actualización (cuando elimina)|
+|[HU007](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU007-%E2%80%90-Confirmar-eliminaci%C3%B3n-de-un-libro)| Juan José Nieto | Diseñar modal de confirmación con botones “Aceptar” y “Cancelar” | Ninguno | Conectar modal con servicio de eliminación |
+|[HU008](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU008-%E2%80%90-Validar-campos-al-registrar-o-editar-un-libro)| Juan José Nieto | Implementar validación de formato ISBN en backend | Problema con validación de ISBN-13 | Revisar y corregir validación para ISBN-13 |
+|[HU009](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU009-%E2%80%90-Buscar-libros-por-diferentes-criterios)| Ken Kagehira | Crear campo de búsqueda y servicio de búsqueda por título | Ninguno | Extender búsqueda para autor e ISBN |
+|[HU010](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU010-%E2%80%90-Mostrar-resultados-de-b%C3%BAsqueda-de-libros) | Ken Kagehira | Implementar lista de resultados con datos principales | Ninguno | Optimizar widget de lista |
+|[HU011](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU011-%E2%80%90-Seleccionar-resultados-de-b%C3%BAsqueda-de-libros) | Juan José Nieto | Configurar navegación a vista de detalles | Error al pasar parámetros | Solucionar problema de navegación |
+
+---
+
 ## Daily 2. Fecha: 30/10/2025 - Hora: 3:30 p.m.
 
 **Invitados** - 
