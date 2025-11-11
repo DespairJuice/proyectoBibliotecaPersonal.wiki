@@ -1,3 +1,20 @@
+## Daily 4. Fecha: 11/11/2025 - Hora: 9:30 a.m.
+
+**Invitados** - 
+
+**Asistentes** - <(Developers) Ken Kagehira / Juan José Nieto>
+
+| HU | Developer | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|----|-----------|----------------|--------------------------|-------------------|
+| [HU006](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU006-%E2%80%90-Eliminar-libro) | Ken Kagehira | Finalizar pruebas funcionales de eliminación en conjunto con frontend. | Ninguno | Actualizar de nuevo el base de dato en render. |
+| [HU007](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU007-%E2%80%90-Confirmar-eliminaci%C3%B3n-de-un-libro) | Juan José Nieto | Realizar pruebas del modal de confirmación y ajuste visual para mantener coherencia con el diseño unificado. | Ninguno | Integrar estilo final con los demás componentes. |
+| [HU008](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU008-%E2%80%90-Validar-campos-al-registrar-o-editar-un-libro) | Juan José Nieto | Comprobar validaciones visuales de formularios y su respuesta en distintas resoluciones. | Ninguno | Ajustar mensajes de validación para mantener uniformidad con el diseño general. |
+| [HU009](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU009-%E2%80%90-Buscar-libros-por-diferentes-criterios) | Ken Kagehira | Unificar diseño del buscador con el resto de la interfaz y revisar consistencia de resultados. | Ninguno | Realizar pruebas de integración entre criterios de búsqueda y visualización de resultados. |
+| [HU010](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU010-%E2%80%90-Mostrar-resultados-de-b%C3%BAsqueda-de-libros) | Ken Kagehira | Refinar estructura visual de la lista de resultados aplicando el nuevo diseño global. | Ninguno | Ejecutar pruebas de rendimiento y visualización final. |
+| [HU011](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU011-%E2%80%90-Seleccionar-resultados-de-b%C3%BAsqueda-de-libros) | Juan José Nieto | Probar navegación entre vistas y verificar consistencia en la presentación de detalles. | Ninguno | Coordinar pruebas finales junto a Ken para validar flujo completo de búsqueda y detalle. |
+
+---
+
 ## Daily 3. Fecha: 04/11/2025 - Hora: 9:30 a.m.
 
 **Invitados** - 
