@@ -1,1 +1,2 @@
-![alt](https://drive.google.com/file/d/1OXf6TcoVopT9ztD4lZf_dYobRQnNduhh/view?usp=drive_link)
+## **Diagrama de despliegue**
+![alt](https://github.com/DespairJuice/proyectoBibliotecaPersonal/blob/main/Diagrama%20de%20despliegue.PNG)
