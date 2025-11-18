@@ -1,6 +1,7 @@
 ### Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 * [Metodología](Metodología)
+* [Diagramas de Despliegue](Diagrama-de-despliegue)
 ---------
 ### Análisis
 * [Requerimientos funcionales](Requerimientos-funcionales)
