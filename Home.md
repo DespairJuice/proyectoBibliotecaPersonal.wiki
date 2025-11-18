@@ -11,6 +11,12 @@ Este proyecto consiste en la realización de una aplicación móvil de gestión 
 |Ken Kagehira Kagehira|kkagehirak@ucentral.edu.co|Desarrollador| 
 
 ---
+
+Video: [Video de demostración](https://drive.google.com/file/d/1yxzpToYsQAuAq4r7wVSeIFZLMKvxiVnm/view?usp=drive_link)
+
+---
+### Detalle
+
 El Backend se implementa con Spring Boot para crear un API RESTful escalable, mientras que el Frontend se desarrolla con Flutter para construir una aplicación móvil multiplataforma.
 
 #### Backend
