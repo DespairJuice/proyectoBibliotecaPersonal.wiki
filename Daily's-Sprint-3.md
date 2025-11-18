@@ -11,7 +11,7 @@
 | [HU008](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU008-%E2%80%90-Validar-campos-al-registrar-o-editar-un-libro) | Juan José Nieto | Comprobar validaciones visuales de formularios y su respuesta en distintas resoluciones. | Ninguno | Ajustar mensajes de validación para mantener uniformidad con el diseño general. |
 | [HU009](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU009-%E2%80%90-Buscar-libros-por-diferentes-criterios) | Ken Kagehira | Unificar diseño del buscador con el resto de la interfaz y revisar consistencia de resultados. | Ninguno | Realizar pruebas de integración entre criterios de búsqueda y visualización de resultados. |
 | [HU010](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU010-%E2%80%90-Mostrar-resultados-de-b%C3%BAsqueda-de-libros) | Ken Kagehira | Refinar estructura visual de la lista de resultados aplicando el nuevo diseño global. | Ninguno | Ejecutar pruebas de rendimiento y visualización final. |
-| [HU011](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU011-%E2%80%90-Seleccionar-resultados-de-b%C3%BAsqueda-de-libros) | Juan José Nieto | Probar navegación entre vistas y verificar consistencia en la presentación de detalles. | Ninguno | Coordinar pruebas finales junto a Ken para validar flujo completo de búsqueda y detalle. |
+| [HU011](https://github.com/DespairJuice/proyectoBibliotecaPersonal/wiki/HU011-%E2%80%90-Seleccionar-resultados-de-b%C3%BAsqueda-de-libros) | Juan José Nieto | Probar navegación entre vistas y verificar consistencia en la presentación de detalles. | Ninguno | Coordinar pruebas finales junto con Ken para validar flujo completo de búsqueda y detalle. |
 
 ---
 
