@@ -12,10 +12,7 @@ Este proyecto consiste en la realización de una aplicación móvil de gestión 
 
 ---
 
-Video: <video width="800" controls>
-  <source src="https://drive.google.com/file/d/1yxzpToYsQAuAq4r7wVSeIFZLMKvxiVnm/view?usp=drive_link" type="video/mp4">
-  Tu navegador no soporta el elemento de video.
-</video>
+<video src="[nombre_de_tu_video.mp4](https://drive.google.com/file/d/1yxzpToYsQAuAq4r7wVSeIFZLMKvxiVnm/view?usp=drive_link)" controls></video>
 
 ---
 ### Detalle
