@@ -44,3 +44,4 @@ La aplicación presenta varias vistas para gestionar la colección:
 
 * Visualización de Búsqueda: Los resultados de la búsqueda y los filtros se presentan en un formato de lista estructurada que incluye el título, autor, ISBN y estado de lectura para facilitar la identificación rápida de los ejemplares encontrados.
 
+Enlace de Frontend: https://github.com/DespairJuice/proyectoBibliotecaPersonal_fronted.git
