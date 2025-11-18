@@ -12,7 +12,7 @@ Este proyecto consiste en la realización de una aplicación móvil de gestión 
 
 ---
 
-<video src="[nombre_de_tu_video.mp4](https://drive.google.com/file/d/1yxzpToYsQAuAq4r7wVSeIFZLMKvxiVnm/view?usp=drive_link)" controls></video>
+Video: [Demostración de aplicación](https://drive.google.com/file/d/1yxzpToYsQAuAq4r7wVSeIFZLMKvxiVnm/view?usp=drive_link)
 
 ---
 ### Detalle
