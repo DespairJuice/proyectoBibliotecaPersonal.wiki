@@ -4,7 +4,7 @@
 
 | Campo | Detalle |
 |-------|---------|
-| Fecha | 18 de Noviembre |
+| Fecha | 20 de Noviembre |
 | Hora | 9:30 AM |
 | Participantes | Developers: Ken Kagehira Kagehira, Juan José Nieto Rojas |
 
