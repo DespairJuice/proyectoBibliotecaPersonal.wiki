@@ -5,7 +5,7 @@
 | Campo | Detalle |
 |-------|---------|
 | Fecha | 18 de Noviembre |
-| Hora |  AM |
+| Hora | 9:30 AM |
 | Participantes | Developers: Ken Kagehira Kagehira, Juan José Nieto Rojas |
 
 ## Objetivo del Sprint
@@ -54,7 +54,7 @@ El objetivo fue completar el CRUD de la aplicación mediante la implementación 
 - Optimización visual y estructural del widget de lista principal.  
 
 ## Demostración
-[Video de demostración](https://drive.google.com/file video)
+
 
 ## Cumplimiento del Sprint
 
