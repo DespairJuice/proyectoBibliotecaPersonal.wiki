@@ -21,7 +21,7 @@ El Backend se implementa con Spring Boot para crear un API RESTful escalable, mi
 
 #### Backend
 
-El backend queda desarrollado en Java con Spring Boot, actúa como el núcleo de la lógica de negocio y la persistencia de datos. Se emplea H2 como base de datos para el entorno de desarrollo y pruebas por su ligereza y PostgreSQL para el entorno de producción, garantizando la estabilidad y conectada por Render. La persistencia se gestiona mediante JPA (Java Persistence API) a través de repositorios. El desarrollo sigue la metodología SCRUM, enfocándose en la entrega continua de valor a través de ciclos cortos llamados Sprints.
+El backend queda desarrollado en Java con Spring Boot, actúa como el núcleo de la lógica de negocio y la persistencia de datos. Se emplea H2 como base de datos para el entorno de desarrollo y pruebas por su ligereza y PostgreSQL para el entorno de producción, garantizando la estabilidad conectando por Render. La persistencia se gestiona mediante JPA (Java Persistence API) a través de repositorios. El desarrollo sigue la metodología SCRUM, enfocándose en la entrega continua de valor a través de ciclos cortos llamados Sprints.
 
 La API expone endpoints RESTful para todas las operaciones de la biblioteca:
 
