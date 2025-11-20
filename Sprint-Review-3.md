@@ -54,7 +54,7 @@ El objetivo fue completar el CRUD de la aplicación mediante la implementación 
 - Optimización visual y estructural del widget de lista principal.  
 
 ## Demostración
-
+[Video de demostración](https://drive.google.com/file/d/1mMFEfQhGa0iApnb3HIqQBv1FgDU2hsNj/view?usp=sharing)
 
 ## Cumplimiento del Sprint
 
